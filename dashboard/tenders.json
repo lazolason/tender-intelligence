@@ -1,10 +1,10 @@
 {
     "meta": {
-        "last_sync": "2026-11-28 17:26",
+        "last_sync": "2026-11-29 17:29",
         "snapshot_origin": "static_scrape",
         "next_run": "Daily 08:00",
-        "build_sha": "c7b9713",
-        "build_id": "2026-11-28 17:26 · c7b9713",
+        "build_sha": "7499779",
+        "build_id": "2026-11-29 17:29 · 7499779",
         "inputs": [
             "eskom.json",
             "municipalities.json",
@@ -32,7 +32,7 @@
             "client": "Eskom",
             "category": "PHAKATHI",
             "closing_date": "2026-12-02T10:00:00",
-            "scraped_date": "2026-11-28T15:24:21.830457",
+            "scraped_date": "2026-11-29T15:26:57.050509",
             "reason": "Phakathi Match: 1 keyword(s)",
             "scores": {
                 "fit_score": 7,
