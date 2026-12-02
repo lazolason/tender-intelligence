@@ -1,10 +1,10 @@
 {
     "meta": {
-        "last_sync": "2026-11-30 21:01",
+        "last_sync": "2026-12-02 04:03",
         "snapshot_origin": "static_scrape",
         "next_run": "Daily 08:00",
-        "build_sha": "99cd333",
-        "build_id": "2026-11-30 21:01 · 99cd333",
+        "build_sha": "5cbc24c",
+        "build_id": "2026-12-02 04:03 · 5cbc24c",
         "inputs": [
             "eskom.json",
             "municipalities.json",
@@ -12,8 +12,8 @@
             "water_boards.json"
         ],
         "validation": {
-            "total": 1,
-            "valid": 1,
+            "total": 2,
+            "valid": 2,
             "invalid": 0,
             "warnings": 0,
             "error_counts": {},
@@ -32,7 +32,7 @@
             "client": "Eskom",
             "category": "PHAKATHI",
             "closing_date": "2026-12-02T10:00:00",
-            "scraped_date": "2026-11-30T18:59:13.866320",
+            "scraped_date": "2026-12-02T02:01:01.051390",
             "reason": "Phakathi Match: 1 keyword(s)",
             "scores": {
                 "fit_score": 7,
@@ -69,6 +69,58 @@
                     ],
                     "matched_keywords": [
                         "flow meters"
+                    ],
+                    "reason": "Specified equipment or process-integration scope"
+                }
+            ]
+        },
+        {
+            "ref": "E3778GXGPLET",
+            "source": "Eskom",
+            "url": "https://tenderbulletin.eskom.co.za/tender/97115",
+            "title": "Supply and Delivery of Chemical Dosing Pumps to Lethabo Power Station for a five (5) year period on an “as and when required” basis.",
+            "short_title": "Chemical_Dosing_Pumps_To",
+            "description": "Supply and Delivery of Chemical Dosing Pumps to Lethabo Power Station for a five (5) year period on an “as and when required” basis.",
+            "client": "Eskom",
+            "category": "PHAKATHI",
+            "closing_date": "2027-01-18T10:00:00",
+            "scraped_date": "2026-12-02T02:01:01.255234",
+            "reason": "Phakathi Match: 1 keyword(s)",
+            "scores": {
+                "fit_score": 7,
+                "fit_reasons": [
+                    "Phakathi category match"
+                ],
+                "fit_grade": "B",
+                "industry_score": 10,
+                "industry_matched": "Power",
+                "industry_grade": "A",
+                "mexel_suitability": 0,
+                "mexel_fit": "Weak",
+                "company_category": "PHAKATHI",
+                "phakathi_suitability": 0,
+                "composite": 8.2,
+                "composite_score": 8.2,
+                "priority": "HIGH",
+                "recommendation": "🔥 PRIORITY BID - Strong fit, pursue immediately"
+            },
+            "portfolios": [
+                "PHAKATHI"
+            ],
+            "companies": [
+                "Phakathi"
+            ],
+            "capabilities": [
+                "Equipment, instrumentation and integration"
+            ],
+            "portfolio_matches": [
+                {
+                    "portfolio": "PHAKATHI",
+                    "capabilities": [
+                        "Equipment, instrumentation and integration"
+                    ],
+                    "matched_keywords": [
+                        "chemical dosing"
                     ],
                     "reason": "Specified equipment or process-integration scope"
                 }
