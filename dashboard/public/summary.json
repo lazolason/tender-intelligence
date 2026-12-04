@@ -1,17 +1,19 @@
 {
-    "generated_at": "2026-12-03 08:59",
-    "build_id": "2026-12-03 08:59 · 3467637",
-    "build_sha": "3467637",
+    "generated_at": "2026-12-04 16:42",
+    "build_id": "2026-12-04 16:42 · 6e67f96",
+    "build_sha": "6e67f96",
     "next_run": "Daily 08:00",
     "counts": {
-        "total": 1,
+        "total": 2,
         "by_company": {
-            "PHAKATHI": 1
+            "PHAKATHI": 2
         },
         "by_priority": {
-            "HIGH": 1
+            "HIGH": 1,
+            "MEDIUM": 1
         },
         "by_source": {
+            "City of Cape Town": 1,
             "Eskom": 1
         }
     },
@@ -25,6 +27,16 @@
             "fit": null,
             "suitability": 8.2,
             "url": "https://tenderbulletin.eskom.co.za/tender/97115"
+        },
+        {
+            "title": "The supply, delivery and offloading of\r\nelectromagnetic, battery operated and mechanical flow meters...",
+            "source": "City of Cape Town",
+            "company": "PHAKATHI",
+            "priority": "MEDIUM",
+            "close_date": "2027-02-04",
+            "fit": null,
+            "suitability": 6.2,
+            "url": ""
         }
     ]
 }

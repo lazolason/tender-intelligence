@@ -1,10 +1,10 @@
 {
     "meta": {
-        "last_sync": "2026-12-03 08:59",
+        "last_sync": "2026-12-04 16:42",
         "snapshot_origin": "static_scrape",
         "next_run": "Daily 08:00",
-        "build_sha": "3467637",
-        "build_id": "2026-12-03 08:59 · 3467637",
+        "build_sha": "6e67f96",
+        "build_id": "2026-12-04 16:42 · 6e67f96",
         "inputs": [
             "eskom.json",
             "municipalities.json",
@@ -12,12 +12,14 @@
             "water_boards.json"
         ],
         "validation": {
-            "total": 1,
-            "valid": 1,
+            "total": 2,
+            "valid": 2,
             "invalid": 0,
-            "warnings": 0,
+            "warnings": 1,
             "error_counts": {},
-            "warning_counts": {}
+            "warning_counts": {
+                "Missing url": 1
+            }
         },
         "planned_opportunity_count": 11
     },
@@ -32,7 +34,7 @@
             "client": "Eskom",
             "category": "PHAKATHI",
             "closing_date": "2027-01-18T10:00:00",
-            "scraped_date": "2026-12-03T06:57:08.494093",
+            "scraped_date": "2026-12-04T14:40:57.237361",
             "reason": "Phakathi Match: 1 keyword(s)",
             "scores": {
                 "fit_score": 7,
@@ -69,6 +71,57 @@
                     ],
                     "matched_keywords": [
                         "chemical dosing"
+                    ],
+                    "reason": "Specified equipment or process-integration scope"
+                }
+            ]
+        },
+        {
+            "ref": "135G/2026/27",
+            "title": "The supply, delivery and offloading of\r\nelectromagnetic, battery operated and mechanical flow meters...",
+            "short_title": "The_Supply_Delivery_And",
+            "client": "City of Cape Town",
+            "closing_date": "2027-02-04",
+            "description": "The supply, delivery and offloading of\r\nelectromagnetic, battery operated and mechanical flow meters... (Bulk Services)",
+            "category": "PHAKATHI",
+            "reason": "Phakathi Match: 1 keyword(s)",
+            "source": "City of Cape Town",
+            "url": "",
+            "scores": {
+                "fit_score": 7,
+                "fit_reasons": [
+                    "Phakathi category match"
+                ],
+                "fit_grade": "B",
+                "industry_score": 5,
+                "industry_matched": "General",
+                "industry_grade": "C",
+                "mexel_suitability": 0,
+                "mexel_fit": "Weak",
+                "company_category": "PHAKATHI",
+                "phakathi_suitability": 0,
+                "composite": 6.2,
+                "composite_score": 6.2,
+                "priority": "MEDIUM",
+                "recommendation": "✅ RECOMMENDED - Good opportunity, prepare bid"
+            },
+            "portfolios": [
+                "PHAKATHI"
+            ],
+            "companies": [
+                "Phakathi"
+            ],
+            "capabilities": [
+                "Equipment, instrumentation and integration"
+            ],
+            "portfolio_matches": [
+                {
+                    "portfolio": "PHAKATHI",
+                    "capabilities": [
+                        "Equipment, instrumentation and integration"
+                    ],
+                    "matched_keywords": [
+                        "flow meters"
                     ],
                     "reason": "Specified equipment or process-integration scope"
                 }
