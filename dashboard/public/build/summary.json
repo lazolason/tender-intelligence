@@ -1,20 +1,21 @@
 {
-    "generated_at": "2026-12-08 20:08",
-    "build_id": "2026-12-08 20:08 · 3d61250",
-    "build_sha": "3d61250",
+    "generated_at": "2026-12-09 22:37",
+    "build_id": "2026-12-09 22:37 · 2c0a9c7",
+    "build_sha": "2c0a9c7",
     "next_run": "Daily 08:00",
     "counts": {
-        "total": 2,
+        "total": 3,
         "by_company": {
-            "PHAKATHI": 2
+            "PHAKATHI": 3
         },
         "by_priority": {
-            "HIGH": 1,
-            "MEDIUM": 1
+            "MEDIUM": 2,
+            "HIGH": 1
         },
         "by_source": {
             "City of Cape Town": 1,
-            "Eskom": 1
+            "Eskom": 1,
+            "National Treasury": 1
         }
     },
     "top": [
@@ -37,6 +38,16 @@
             "fit": null,
             "suitability": 6.2,
             "url": ""
+        },
+        {
+            "title": "COMPUTER MONITOR 27 INCH",
+            "source": "National Treasury",
+            "company": "PHAKATHI",
+            "priority": "MEDIUM",
+            "close_date": "2026-12-15",
+            "fit": null,
+            "suitability": 6.2,
+            "url": "https://www.etenders.gov.za/Home/opportunities"
         }
     ]
 }

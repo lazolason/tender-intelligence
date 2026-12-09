@@ -1,10 +1,10 @@
 {
     "meta": {
-        "last_sync": "2026-12-08 20:08",
+        "last_sync": "2026-12-09 22:37",
         "snapshot_origin": "static_scrape",
         "next_run": "Daily 08:00",
-        "build_sha": "3d61250",
-        "build_id": "2026-12-08 20:08 · 3d61250",
+        "build_sha": "2c0a9c7",
+        "build_id": "2026-12-09 22:37 · 2c0a9c7",
         "inputs": [
             "eskom.json",
             "municipalities.json",
@@ -12,8 +12,8 @@
             "water_boards.json"
         ],
         "validation": {
-            "total": 2,
-            "valid": 2,
+            "total": 3,
+            "valid": 3,
             "invalid": 0,
             "warnings": 1,
             "error_counts": {},
@@ -34,7 +34,7 @@
             "client": "Eskom",
             "category": "PHAKATHI",
             "closing_date": "2027-01-18T10:00:00",
-            "scraped_date": "2026-12-08T18:05:07.123559",
+            "scraped_date": "2026-12-09T20:35:00.780291",
             "reason": "Phakathi Match: 1 keyword(s)",
             "scores": {
                 "fit_score": 7,
@@ -122,6 +122,82 @@
                     ],
                     "matched_keywords": [
                         "flow meters"
+                    ],
+                    "reason": "Specified equipment or process-integration scope"
+                }
+            ]
+        },
+        {
+            "ref": "RQ-112799",
+            "attachments": [
+                {
+                    "name": "Standard Bidding Document(SBD1).pdf",
+                    "url": "https://www.etenders.gov.za/home/Download/?blobName=dc53fdc1-b65d-4d06-9144-65ff9339b9bf.pdf&downloadedFileName=Standard+Bidding+Document%28SBD1%29.pdf"
+                },
+                {
+                    "name": "Standard Bidding Document(SBD6.1) .pdf",
+                    "url": "https://www.etenders.gov.za/home/Download/?blobName=54363860-756e-4d4f-a3c5-8013dc0e9a2c.pdf&downloadedFileName=Standard+Bidding+Document%28SBD6.1%29+.pdf"
+                },
+                {
+                    "name": "Standard Bidding Document(SBD4).pdf",
+                    "url": "https://www.etenders.gov.za/home/Download/?blobName=8a4857c0-ecd6-4410-baa0-85ec3e4343b4.pdf&downloadedFileName=Standard+Bidding+Document%28SBD4%29.pdf"
+                },
+                {
+                    "name": "Standard Bidding Document(SBD3.1) -Firm Prices.pdf",
+                    "url": "https://www.etenders.gov.za/home/Download/?blobName=0721ecb7-a8db-4133-b164-c9e8cff3f3e1.pdf&downloadedFileName=Standard+Bidding+Document%28SBD3.1%29+-Firm+Prices.pdf"
+                },
+                {
+                    "name": "Monitor Spec 2026.pdf",
+                    "url": "https://www.etenders.gov.za/home/Download/?blobName=07994985-5867-4b54-977b-e49fc9a2c8a3.pdf&downloadedFileName=Monitor+Spec+2026.pdf"
+                }
+            ],
+            "source_id": 181809,
+            "title": "COMPUTER MONITOR 27 INCH",
+            "description": "COMPUTER MONITOR 27 INCH | Reference: RQ-112799 | Supplies: Computer Equipment | Request for Quotation | THIS RFQ IS VALID ONLY FOR SUPPLIERS WHO ARE REGISTERED ON THE SITA RFB 740-2026 TRANSVERSAL CONTRACT. ANY BID RECEIVED FROM A SUPPLIER WHO IS NOT REGISTERED ON SITA RFB 740-2026 WILL BE AUTOMATICALLY DISQUALIFIED",
+            "client": "Statistics South Africa",
+            "source": "National Treasury",
+            "ref_is_authoritative": true,
+            "url": "https://www.etenders.gov.za/Home/opportunities",
+            "closing_date": "2026-12-15",
+            "published_date": "2026-12-09",
+            "reason": "Phakathi Match: 1 keyword(s)",
+            "short_title": "Computer_Monitor_27_Inch",
+            "category": "PHAKATHI",
+            "scores": {
+                "fit_score": 7,
+                "fit_reasons": [
+                    "Phakathi category match"
+                ],
+                "fit_grade": "B",
+                "industry_score": 5,
+                "industry_matched": "General",
+                "industry_grade": "C",
+                "mexel_suitability": 0,
+                "mexel_fit": "Weak",
+                "company_category": "PHAKATHI",
+                "phakathi_suitability": 0,
+                "composite": 6.2,
+                "composite_score": 6.2,
+                "priority": "MEDIUM",
+                "recommendation": "✅ RECOMMENDED - Good opportunity, prepare bid"
+            },
+            "portfolios": [
+                "PHAKATHI"
+            ],
+            "companies": [
+                "Phakathi"
+            ],
+            "capabilities": [
+                "Equipment, instrumentation and integration"
+            ],
+            "portfolio_matches": [
+                {
+                    "portfolio": "PHAKATHI",
+                    "capabilities": [
+                        "Equipment, instrumentation and integration"
+                    ],
+                    "matched_keywords": [
+                        "computer monitor"
                     ],
                     "reason": "Specified equipment or process-integration scope"
                 }
