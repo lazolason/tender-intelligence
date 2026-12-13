@@ -70,7 +70,7 @@ def refresh(root):
         tender.update({key: classification[key] for key in PORTFOLIO_FIELDS})
         tender.update(company=' / '.join(classification['companies']), priority=scores['priority'], score=scores['composite_score'])
         matches.append(tender)
-    meta = {**existing['meta'], **state, 'last_sync': now, 'last_update': now, 'tender_count': len(matches), 'snapshot_origin': 'public_source_refresh_without_database_write', 'source_records': len(rows), 'captured_notice_count': captured['notice_count'], 'discovery_index_url': '/public/discovery-index.json'}
+    meta = {**existing['meta'], **state, 'last_sync': now, 'last_update': now, 'data_as_of': now[:10], 'tender_count': len(matches), 'snapshot_origin': 'public_source_refresh_without_database_write', 'source_records': len(rows), 'captured_notice_count': captured['notice_count'], 'discovery_index_url': '/public/discovery-index.json'}
     meta.pop('scope_refresh', None)
     payload = {'meta': meta, 'tenders': matches, 'planned_opportunities': existing.get('planned_opportunities', [])}
     for destination in ['dashboard/tenders.json', 'dashboard/public/tenders-latest.json']:

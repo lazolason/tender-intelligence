@@ -241,6 +241,7 @@ def build_snapshot(limit: int) -> dict:
 
     meta: Dict[str, Any] = {
         "last_sync": last_sync,
+        "data_as_of": last_sync[:10],
         "snapshot_origin": "static_scrape",
         "failed_sources": failures,
         "next_run": "Daily 08:00",
@@ -324,6 +325,7 @@ def build_snapshot_from_inputs(paths: List[str], limit: int) -> dict:
     build_sha = _get_build_sha()
     meta: Dict[str, Any] = {
         "last_sync": last_sync,
+        "data_as_of": last_sync[:10],
         "snapshot_origin": "static_scrape",
         "next_run": "Daily 08:00",
         "build_sha": build_sha,

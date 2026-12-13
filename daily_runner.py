@@ -240,7 +240,32 @@ def run_daily():
     except Exception as e:
         results["backup"] = {"status": "error", "message": str(e)}
         print(f"   ⚠️ Backup generation failed: {e}")
-    
+
+    # Step 6: Publish the snapshot to the hosted dashboard
+    # The hosted page is built from this scan, not from a second nightly
+    # scrape, so the digest and the page can never show different data. A
+    # Treasury outage still publishes, stamped with meta.data_as_of.
+    print("\n🌐 Step 6: Publishing snapshot to hosted dashboard...")
+    try:
+        if not results.get("sync") or results["sync"].get("status") != "success":
+            results["publish"] = {"status": "skipped", "reason": "sync_failed"}
+            print("   ⚠️ Dashboard sync did not complete - not publishing")
+        else:
+            from tools.publish_dashboard import publish
+
+            publish_result = publish()
+            results["publish"] = publish_result
+            if publish_result.get("status") == "published":
+                print(
+                    f"   ✅ Published {publish_result['commit'][:7]} "
+                    f"(Treasury data as of {publish_result.get('data_as_of')})"
+                )
+            else:
+                print(f"   ℹ️ Publish {publish_result.get('status')}")
+    except Exception as e:
+        results["publish"] = {"status": "error", "message": str(e)}
+        print(f"   ⚠️ Publish failed: {e}")
+
     # Final summary
     print("\n" + "=" * 60)
     print("🎉 DAILY TENDER SCAN COMPLETE")

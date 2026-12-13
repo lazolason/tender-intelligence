@@ -143,6 +143,18 @@ PHAKATHI_KEYWORDS = [
     "interactive display", "interactive displays", "interactive flat panel",
     "interactive flat panels", "touch screen monitor", "touchscreen monitor",
     "computer monitor", "computer monitors", "display monitor", "display monitors",
+    # Display, AV and IT supply wordings that buyers use instead of
+    # "interactive touch panel" or "computer monitor". Without these a
+    # re-worded display advert scored no portfolio and never reached the
+    # dashboard or the digest.
+    "led screen", "led screens", "led display", "led displays",
+    "digital signage", "video wall", "video walls",
+    "video conferencing", "video conferencing unit", "video conferencing units",
+    "video conferencing system", "video conferencing systems",
+    "projector", "projectors",
+    "prepaid electricity meter", "prepaid electricity meters",
+    "electricity meter", "electricity meters",
+    "energy meter", "energy meters", "smart meter", "smart meters",
 ]
 
 # Broad instrumentation and preservation words need a relevant circuit/system.

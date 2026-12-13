@@ -237,6 +237,27 @@ def get_search_url(tender):
     return f"https://www.google.com/search?q={quote(search_query)}"
 
 
+def latest_primary_feed_date(db_path=None):
+    """Date the primary eTenders feed last returned records, as YYYY-MM-DD.
+
+    When National Treasury cannot be reached the database keeps the previous
+    rows, so this stays at the last successful sighting while the dashboard
+    itself is rebuilt today. That difference is the honest age of the
+    Treasury half of the snapshot.
+    """
+    try:
+        with sqlite3.connect(db_path or DB_PATH) as conn:
+            row = conn.execute(
+                "SELECT MAX(last_seen_at) FROM tenders WHERE source = ?",
+                ("National Treasury",),
+            ).fetchone()
+    except sqlite3.Error:
+        return None
+    if row and row[0]:
+        return str(row[0])[:10]
+    return None
+
+
 def write_dashboard_payload(payload, *, output_paths=None):
     """Write the dashboard payload to all configured snapshot locations."""
     paths = list(output_paths or [TENDERS_DATA_JSON, PUBLIC_TENDERS_JSON])
@@ -263,7 +284,8 @@ def sync():
             "next_run": "Daily 08:00",
             "tender_count": len(tenders),
             "last_update": datetime.now().isoformat(),
-            "planned_opportunity_count": len(planned_opportunities)
+            "planned_opportunity_count": len(planned_opportunities),
+            "data_as_of": latest_primary_feed_date()
         },
         "tenders": tenders
     }
@@ -307,8 +329,14 @@ def sync():
 
         category_display = t.get("category", "Unknown")
         company_map = {"MEXEL": "Mexel", "PHAKATHI": "Phakathi"}
-        category = company_map.get(category_display, category_display)
-        company = company_map.get(category_display, "Unknown")
+        # The hosted dashboard has always carried the company codes in this
+        # field, and REICON/ODACON chemistry is delivered through Phakathi.
+        category_codes = {"MEXEL": "MEXEL", "PHAKATHI": "PHAKATHI", "REICON_ODACON": "PHAKATHI"}
+        category = category_codes.get(category_display, category_display)
+        company = company_map.get(
+            category_display,
+            "Phakathi" if category_display == "REICON_ODACON" else "Unknown",
+        )
 
         tender_data = {
             "ref": t.get("ref", "N/A"),

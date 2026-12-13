@@ -1,5 +1,6 @@
 import pytest
-from keyword_rules import STRONG_MATCH_KEYWORDS, SYSTEM_KEYWORDS, ACTION_KEYWORDS, NEGATIVE_KEYWORDS, EXCLUDE_KEYWORDS
+from keyword_rules import STRONG_MATCH_KEYWORDS, SYSTEM_KEYWORDS, ACTION_KEYWORDS, NEGATIVE_KEYWORDS, EXCLUDE_KEYWORDS, PHAKATHI_KEYWORDS
+from classify_engine import classify_tender
 
 def has_any(text, keywords):
     """Utility to check if any keyword appears in text (case-insensitive)."""
@@ -101,4 +102,30 @@ def test_legacy_exclude_keywords_alias():
 )
 def test_keyword_lists_do_not_contain_exact_duplicates(keyword_list):
     """Keyword lists should stay deduplicated for maintainability."""
+    assert len(keyword_list) == len(set(keyword_list))
+
+
+@pytest.mark.parametrize(
+    "title",
+    [
+        "Supply and delivery of 65-inch LED screens for boardrooms",
+        "Supply and delivery of LED displays for the operations centre",
+        "Digital signage system for head office",
+        "Supply, delivery and installation of video conferencing units",
+        "Supply and delivery of projectors for training rooms",
+        "Supply and delivery of prepaid electricity meters",
+        "Supply, installation and commissioning of smart meters",
+        "Supply and delivery of energy meters for substations",
+    ],
+)
+def test_display_and_it_supply_wordings_route_to_phakathi(title):
+    """Display, AV and metering wordings must not depend on one exact phrase."""
+    result = classify_tender(title, "")
+
+    assert "PHAKATHI" in (result.get("portfolios") or [])
+
+
+@pytest.mark.parametrize("keyword_list", [PHAKATHI_KEYWORDS])
+def test_phakathi_keywords_do_not_contain_exact_duplicates(keyword_list):
+    """Phakathi list should also stay deduplicated."""
     assert len(keyword_list) == len(set(keyword_list))

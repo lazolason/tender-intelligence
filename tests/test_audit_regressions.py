@@ -182,8 +182,15 @@ def test_checked_in_dashboard_snapshot_contains_only_current_scope_matches():
     if refresh:
         assert refresh['records_reviewed'] == len(payload['tenders']) + refresh['records_removed_as_out_of_scope'] + refresh.get('records_quarantined_unverified', 0)
     else:
-        assert payload['meta']['snapshot_origin'] == 'public_source_refresh_without_database_write'
-        assert any(source['source'] == 'National Treasury' and source['status'] == 'success' for source in payload['meta']['source_health'])
+        meta = payload['meta']
+        assert meta['snapshot_origin'] in {
+            'local_database',
+            'public_source_refresh_without_database_write',
+            'static_scrape',
+        }
+        # Whatever built the snapshot, it must say how old its primary-feed
+        # data is, so a degraded publish is visible instead of silent.
+        assert meta.get('data_as_of'), 'checked-in snapshot must state the age of its primary-feed data'
     assert all(classify_tender(row['title'], row.get('description', ''))['category'] != 'EXCLUDED' for row in payload['tenders'])
 
 

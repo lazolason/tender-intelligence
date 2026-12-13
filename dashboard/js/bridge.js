@@ -125,7 +125,10 @@ function updateHeader(meta = {}, payload = {}) {
             ? `Synced ${formatSyncTime(lastSyncTs)}`
             : 'Sync time unavailable';
         const ageLabel = formatAge(ageHours);
-        lastSyncEl.textContent = ageLabel ? `${syncLabel} · ${ageLabel}` : syncLabel;
+        const dataAsOf = meta.data_as_of ? String(meta.data_as_of).slice(0, 10) : '';
+        const syncDate = String(lastSyncRaw).slice(0, 10);
+        const asOfLabel = dataAsOf && dataAsOf !== syncDate ? ` · Treasury data as of ${dataAsOf}` : '';
+        lastSyncEl.textContent = ageLabel ? `${syncLabel} · ${ageLabel}${asOfLabel}` : `${syncLabel}${asOfLabel}`;
         const nextRun = meta.next_run ? ` Next run: ${meta.next_run}.` : '';
         lastSyncEl.title = `${lastSyncRaw === '--' ? 'No sync timestamp in the snapshot' : `Snapshot timestamp: ${lastSyncRaw}.`}${nextRun}`;
     }
