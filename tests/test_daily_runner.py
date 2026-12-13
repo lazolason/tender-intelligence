@@ -6,6 +6,18 @@ from types import ModuleType
 import daily_runner
 
 
+def test_publishing_is_disabled_during_tests(monkeypatch):
+    """A test run must never push a snapshot to the hosted repository."""
+    monkeypatch.setenv("PYTEST_CURRENT_TEST", "tests/test_daily_runner.py::test")
+    assert daily_runner.publishing_disabled() is True
+
+    monkeypatch.delenv("PYTEST_CURRENT_TEST")
+    assert daily_runner.publishing_disabled() is False
+
+    monkeypatch.setenv("PUBLISH_DASHBOARD", "false")
+    assert daily_runner.publishing_disabled() is True
+
+
 @pytest.mark.parametrize("failure", [None, "email", "scan", "sync", "primary", "disabled"])
 def test_run_daily_writes_status_and_reports_step_results(tmp_path, monkeypatch, failure):
     status_path = tmp_path / "output" / "last_daily_run.json"

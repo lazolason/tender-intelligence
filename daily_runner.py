@@ -46,6 +46,13 @@ def persist_run_results(results, path: str | None = None):
 
 
 
+def publishing_disabled():
+    """Never publish from a test run or when a caller turns publishing off."""
+    if os.environ.get("PYTEST_CURRENT_TEST"):
+        return True
+    return os.environ.get("PUBLISH_DASHBOARD", "").strip().lower() in {"0", "false", "no", "off"}
+
+
 def completed_daily_run_today(path=None):
     """Skip repeated successful runs, while allowing failed or partial runs to retry."""
     try:
@@ -247,7 +254,10 @@ def run_daily():
     # Treasury outage still publishes, stamped with meta.data_as_of.
     print("\n🌐 Step 6: Publishing snapshot to hosted dashboard...")
     try:
-        if not results.get("sync") or results["sync"].get("status") != "success":
+        if publishing_disabled():
+            results["publish"] = {"status": "skipped", "reason": "publishing_disabled"}
+            print("   ℹ️ Publishing disabled for this run")
+        elif not results.get("sync") or results["sync"].get("status") != "success":
             results["publish"] = {"status": "skipped", "reason": "sync_failed"}
             print("   ⚠️ Dashboard sync did not complete - not publishing")
         else:

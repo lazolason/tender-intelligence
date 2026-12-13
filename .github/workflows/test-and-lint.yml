@@ -22,7 +22,9 @@ jobs:
         run: ruff check . --line-length 120
 
   dashboard-test:
-    runs-on: ubuntu-latest
+    # Playwright 1.59 has no chromium build for ubuntu26.04, which
+    # ubuntu-latest now resolves to. Pin the image that it supports.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
       - name: Set up Node
