@@ -170,6 +170,27 @@ def test_run_daily_writes_status_and_reports_step_results(tmp_path, monkeypatch,
     assert persisted["scan"]["status"] == "success"
     assert persisted["sync"]["status"] == "success"
     assert persisted["email"]["status"] == "sent"
+    # A test run must never reach the repository, even after a clean scan.
+    assert persisted["publish"] == {"status": "skipped", "reason": "publishing_disabled"}
+
+
+def test_publish_commit_message_names_the_data_age(monkeypatch):
+    """The publish commit must say how old the Treasury data is."""
+    from tools.publish_dashboard import _write_commit_message
+
+    message = _write_commit_message({"last_sync": "2026-12-13 08:11", "data_as_of": "2026-12-10"})
+
+    assert "2026-12-13 08:11" in message
+    assert "Treasury data as of 2026-12-10" in message
+
+
+def test_publish_refuses_a_missing_snapshot(tmp_path, monkeypatch):
+    """A publish must fail loudly instead of committing an empty snapshot."""
+    from tools import publish_dashboard
+
+    monkeypatch.setattr(publish_dashboard, "PROJECT_DIR", str(tmp_path))
+    with pytest.raises(RuntimeError, match="Missing snapshot file"):
+        publish_dashboard._stage_and_commit(str(tmp_path), {})
 
 
 @pytest.mark.parametrize("status, expected", [
