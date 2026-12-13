@@ -116,6 +116,8 @@ def test_keyword_lists_do_not_contain_exact_duplicates(keyword_list):
         "Supply and delivery of prepaid electricity meters",
         "Supply, installation and commissioning of smart meters",
         "Supply and delivery of energy meters for substations",
+        "Supply and delivery of radar level sensors",
+        "Supply and delivery of water quality analysers",
     ],
 )
 def test_display_and_it_supply_wordings_route_to_phakathi(title):

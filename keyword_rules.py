@@ -155,6 +155,14 @@ PHAKATHI_KEYWORDS = [
     "prepaid electricity meter", "prepaid electricity meters",
     "electricity meter", "electricity meters",
     "energy meter", "energy meters", "smart meter", "smart meters",
+    # Instrument supply wordings. These name a device, so they need no
+    # surrounding cooling or boiler context to be PISO work.
+    "radar level sensor", "radar level sensors", "level sensor", "level sensors",
+    "level transmitter", "level transmitters",
+    "electromagnetic flow meter", "ultrasonic flow meter", "clamp-on flow meter",
+    "water quality analyser", "water quality analyzer",
+    "water quality analysers", "water quality analyzers",
+    "conductivity meter", "conductivity meters",
 ]
 
 # Broad instrumentation and preservation words need a relevant circuit/system.
