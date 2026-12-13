@@ -1,621 +1,2988 @@
 {
-    "meta": {
-        "last_sync": "2026-12-09 22:37",
-        "snapshot_origin": "static_scrape",
-        "next_run": "Daily 08:00",
-        "build_sha": "2c0a9c7",
-        "build_id": "2026-12-09 22:37 · 2c0a9c7",
-        "inputs": [
-            "eskom.json",
-            "municipalities.json",
-            "national_treasury.json",
-            "water_boards.json"
+  "meta": {
+    "last_sync": "2026-12-13 12:23",
+    "snapshot_origin": "local_database",
+    "next_run": "Daily 08:00",
+    "tender_count": 10,
+    "last_update": "2026-12-13T12:23:57.061012",
+    "planned_opportunity_count": 11,
+    "data_as_of": "2026-12-10",
+    "checked_at": "2026-11-04T16:57:32.880462+00:00",
+    "review_queue": [
+      {
+        "ref": "RFQ-112823",
+        "title": "Computer (CPU) with Monitor (All in one AI PC-Intel Core 5235 1 TB SSD 32GB)",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [
+          {
+            "name": "Standard Bidding Document(SBD6.1) new.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=91ad2e71-b4ab-4eef-a1ff-06cb5610e413.pdf&downloadedFileName=Standard+Bidding+Document%28SBD6.1%29+new.pdf",
+            "characters": 9878
+          }
         ],
-        "validation": {
-            "total": 3,
-            "valid": 3,
-            "invalid": 0,
-            "warnings": 1,
-            "error_counts": {},
-            "warning_counts": {
-                "Missing url": 1
-            }
-        },
-        "planned_opportunity_count": 11
-    },
-    "tenders": [
-        {
-            "ref": "E3778GXGPLET",
-            "source": "Eskom",
-            "url": "https://tenderbulletin.eskom.co.za/tender/97115",
-            "title": "Supply and Delivery of Chemical Dosing Pumps to Lethabo Power Station for a five (5) year period on an “as and when required” basis.",
-            "short_title": "Chemical_Dosing_Pumps_To",
-            "description": "Supply and Delivery of Chemical Dosing Pumps to Lethabo Power Station for a five (5) year period on an “as and when required” basis.",
-            "client": "Eskom",
-            "category": "PHAKATHI",
-            "closing_date": "2027-01-18T10:00:00",
-            "scraped_date": "2026-12-09T20:35:00.780291",
-            "reason": "Phakathi Match: 1 keyword(s)",
-            "scores": {
-                "fit_score": 7,
-                "fit_reasons": [
-                    "Phakathi category match"
-                ],
-                "fit_grade": "B",
-                "industry_score": 10,
-                "industry_matched": "Power",
-                "industry_grade": "A",
-                "mexel_suitability": 0,
-                "mexel_fit": "Weak",
-                "company_category": "PHAKATHI",
-                "phakathi_suitability": 0,
-                "composite": 8.2,
-                "composite_score": 8.2,
-                "priority": "HIGH",
-                "recommendation": "🔥 PRIORITY BID - Strong fit, pursue immediately"
-            },
-            "portfolios": [
-                "PHAKATHI"
+        "limitations": [
+          "No readable PDF text; OCR/manual review required",
+          "Document is not a PDF; archive/other format requires review",
+          "Additional attachments not analysed"
+        ],
+        "client": "Statistics South Africa",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "RFQ 202140",
+        "title": "RFQ 202140: SUPPLY AND DELIVER OF THE HIGH PRECISION DENSITY METER FOR MEASURING SOLIDS",
+        "client": "SA Bureau of Standards",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical"
             ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "chemical dosing"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
+            "Process dosing and instrumentation": [
+              "density meter"
             ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
         },
-        {
-            "ref": "135G/2026/27",
-            "title": "The supply, delivery and offloading of\r\nelectromagnetic, battery operated and mechanical flow meters...",
-            "short_title": "The_Supply_Delivery_And",
-            "client": "City of Cape Town",
-            "closing_date": "2027-02-04",
-            "description": "The supply, delivery and offloading of\r\nelectromagnetic, battery operated and mechanical flow meters... (Bulk Services)",
-            "category": "PHAKATHI",
-            "reason": "Phakathi Match: 1 keyword(s)",
-            "source": "City of Cape Town",
-            "url": "",
-            "scores": {
-                "fit_score": 7,
-                "fit_reasons": [
-                    "Phakathi category match"
-                ],
-                "fit_grade": "B",
-                "industry_score": 5,
-                "industry_matched": "General",
-                "industry_grade": "C",
-                "mexel_suitability": 0,
-                "mexel_fit": "Weak",
-                "company_category": "PHAKATHI",
-                "phakathi_suitability": 0,
-                "composite": 6.2,
-                "composite_score": 6.2,
-                "priority": "MEDIUM",
-                "recommendation": "✅ RECOMMENDED - Good opportunity, prepare bid"
-            },
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "flow meters"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "RE ADVERSITED RFQKZNM04AUG098",
+        "title": "TELEMETRY SERVICES FOR A PERIOD OF 5 YEARS (60 MONTHS)",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "telemetry"
             ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
         },
-        {
-            "ref": "RQ-112799",
-            "attachments": [
-                {
-                    "name": "Standard Bidding Document(SBD1).pdf",
-                    "url": "https://www.etenders.gov.za/home/Download/?blobName=dc53fdc1-b65d-4d06-9144-65ff9339b9bf.pdf&downloadedFileName=Standard+Bidding+Document%28SBD1%29.pdf"
-                },
-                {
-                    "name": "Standard Bidding Document(SBD6.1) .pdf",
-                    "url": "https://www.etenders.gov.za/home/Download/?blobName=54363860-756e-4d4f-a3c5-8013dc0e9a2c.pdf&downloadedFileName=Standard+Bidding+Document%28SBD6.1%29+.pdf"
-                },
-                {
-                    "name": "Standard Bidding Document(SBD4).pdf",
-                    "url": "https://www.etenders.gov.za/home/Download/?blobName=8a4857c0-ecd6-4410-baa0-85ec3e4343b4.pdf&downloadedFileName=Standard+Bidding+Document%28SBD4%29.pdf"
-                },
-                {
-                    "name": "Standard Bidding Document(SBD3.1) -Firm Prices.pdf",
-                    "url": "https://www.etenders.gov.za/home/Download/?blobName=0721ecb7-a8db-4133-b164-c9e8cff3f3e1.pdf&downloadedFileName=Standard+Bidding+Document%28SBD3.1%29+-Firm+Prices.pdf"
-                },
-                {
-                    "name": "Monitor Spec 2026.pdf",
-                    "url": "https://www.etenders.gov.za/home/Download/?blobName=07994985-5867-4b54-977b-e49fc9a2c8a3.pdf&downloadedFileName=Monitor+Spec+2026.pdf"
-                }
-            ],
-            "source_id": 181809,
-            "title": "COMPUTER MONITOR 27 INCH",
-            "description": "COMPUTER MONITOR 27 INCH | Reference: RQ-112799 | Supplies: Computer Equipment | Request for Quotation | THIS RFQ IS VALID ONLY FOR SUPPLIERS WHO ARE REGISTERED ON THE SITA RFB 740-2026 TRANSVERSAL CONTRACT. ANY BID RECEIVED FROM A SUPPLIER WHO IS NOT REGISTERED ON SITA RFB 740-2026 WILL BE AUTOMATICALLY DISQUALIFIED",
-            "client": "Statistics South Africa",
-            "source": "National Treasury",
-            "ref_is_authoritative": true,
-            "url": "https://www.etenders.gov.za/Home/opportunities",
-            "closing_date": "2026-12-15",
-            "published_date": "2026-12-09",
-            "reason": "Phakathi Match: 1 keyword(s)",
-            "short_title": "Computer_Monitor_27_Inch",
-            "category": "PHAKATHI",
-            "scores": {
-                "fit_score": 7,
-                "fit_reasons": [
-                    "Phakathi category match"
-                ],
-                "fit_grade": "B",
-                "industry_score": 5,
-                "industry_matched": "General",
-                "industry_grade": "C",
-                "mexel_suitability": 0,
-                "mexel_fit": "Weak",
-                "company_category": "PHAKATHI",
-                "phakathi_suitability": 0,
-                "composite": 6.2,
-                "composite_score": 6.2,
-                "priority": "MEDIUM",
-                "recommendation": "✅ RECOMMENDED - Good opportunity, prepare bid"
-            },
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "computer monitor"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [
+          {
+            "name": "RE \u2013 ADVERSITED RFQ-KZN.M04AUG098.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=2a938ec3-c3d3-4c68-a8a0-9850c0165782.pdf&downloadedFileName=RE+%E2%80%93+ADVERSITED+RFQ-KZN.M04AUG098.pdf",
+            "characters": 40000
+          }
+        ],
+        "limitations": [],
+        "client": "KwaZulu-Natal Museum",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "DFFE-B013 (26-27)",
+        "title": "THE APPOINTMENT OF THE PROFESSIONAL SERVICE PROVIDER FOR A PERIOD OF 24 MONTHS TO DEVELOP AN INVENTORY, PHASE-OUT PLAN, AND A SOCIOECONOMIC ASSESSMENT OF PHASING OUT THE PERSISTENT ORGANIC POLLUTANTS (DICOFOL, METHOXYCHLOR, CHLORPYRIFOS, MEDIUM-CHAIN CHLORINATED PARAFFINS AND LONG-CHAIN PERFLUOROCARBOXYLIC ACIDS, THEIR SALTS AND RELATED COMPOUNDS) AND CHEMICALS PROPOSED FOR LISTING (POLYBROMINATED DIBENZO-P-DIOXINS AND DIBENZOFURANS AND MIXED POLYBROMINATED/CHLORINATED DIBENZO-P-DIOXINS) UNDER S",
+        "client": "National - Environment, Forestry and Fisheries",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemicals"
             ]
-        }
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3776GXMPGRO",
+        "title": "Boiler inspections and plant failure investigations for maintenance and outage at Grootvlei Power Station for a period of 5 years on as and when required basis.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [
+          {
+            "name": "Invitation to Tender (ITT).pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=58296afd-9332-4aa1-a58c-2dc9a9a9cdb9.pdf&downloadedFileName=Invitation+to+Tender+%28ITT%29.pdf",
+            "characters": 40000
+          }
+        ],
+        "limitations": [],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "RFP199/2026",
+        "title": "APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR THE PROVISION OF PROFESSIONAL SERVICES TO PLAN, DESIGN, MONITOR AND COMPLETE [AS PER FIDPM STAGES 2 \u2013 7] MANZANA SSS IN THE EASTERN CAPE",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [
+          {
+            "name": "Annexure A - Health and Safety Specifications.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=664869a0-90d5-4eef-87f6-46fe6ed11099.pdf&downloadedFileName=Annexure+A+-+Health+and+Safety+Specifications.pdf",
+            "characters": 40000
+          },
+          {
+            "name": "RFP199.2026 MANZANA PRIMARY SCHOOL.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=a08f9ea6-19fc-4500-a9b4-b3f8e745166b.pdf&downloadedFileName=RFP199.2026+MANZANA+PRIMARY+SCHOOL.pdf",
+            "characters": 40000
+          }
+        ],
+        "limitations": [
+          "No readable PDF text; OCR/manual review required",
+          "Additional attachments not analysed"
+        ],
+        "client": "Development Bank of Southern Africa",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "ALMT06/2026",
+        "title": "Supply and Delivery of Water Treatment Chemicals for a period of 36 Months",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemicals",
+              "water treatment"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [
+          {
+            "name": "Tender Advert Closing 01 December.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=c14e7fe5-a6a6-4199-88fa-4312cf834cec.pdf&downloadedFileName=Tender+Advert+Closing+01+December.pdf",
+            "characters": 3418
+          }
+        ],
+        "limitations": [],
+        "client": "Chief Albert Luthuli Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "RFP200/2026",
+        "title": "APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR THE PROVISION OF PROFESSIONAL SERVICES TO PLAN, DESIGN, MONITOR AND COMPLETE [AS PER FIDPM STAGES 2 \u2013 7] MYOLWA PS IN THE EASTERN CAPE.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [
+          {
+            "name": "Annexure A - Health and Safety Specifications.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=a7e42815-a1fe-42e5-8d30-4ec66c348bdd.pdf&downloadedFileName=Annexure+A+-+Health+and+Safety+Specifications.pdf",
+            "characters": 40000
+          },
+          {
+            "name": "Annexure B - Baseline Risk Assessment.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=44a17336-ff14-494c-b522-343868e11f1e.pdf&downloadedFileName=Annexure+B+-+Baseline+Risk+Assessment.pdf",
+            "characters": 40000
+          }
+        ],
+        "limitations": [
+          "No readable PDF text; OCR/manual review required",
+          "Additional attachments not analysed"
+        ],
+        "client": "Development Bank of Southern Africa",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "RFP201/2026",
+        "title": "APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR THE PROVISION OF PROFESSIONAL SERVICES TO PLAN, DESIGN, MONITOR AND COMPLETE [AS PER FIDPM STAGES 2 \u2013 7] NOBANTU SSS, IN THE EASTERN CAPE.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Development Bank of Southern Africa",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3729GXMPDUV",
+        "title": "Cooling Water and Potable water clarifier cleaning services",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3748GXMPHEN",
+        "title": "DESIGN AND REPLACEMENT OF FUEL OIL FLOW METERS FOR A PERIOD OF 24 MONTHS",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [
+          "PHAKATHI"
+        ],
+        "discovery": {
+          "tier": "strong_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "flow meters"
+            ]
+          },
+          "reason": "Current capability rules match; specification and eligibility still require review"
+        },
+        "reason": "Specification/eligibility check required",
+        "documents_checked": [
+          {
+            "name": "Scope of Work- FUEL OIL INSTALLATION.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=c3b88d1f-e374-4137-a44a-8381b82db8be.pdf&downloadedFileName=Scope+of+Work-+FUEL+OIL+INSTALLATION.pdf",
+            "characters": 36465
+          },
+          {
+            "name": "Tender Technical Evaluation-Fuel Oil Flow Meters.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=0691bbbf-9648-4419-8374-b308f0ecbe4c.pdf&downloadedFileName=Tender+Technical+Evaluation-Fuel+Oil+Flow+Meters.pdf",
+            "characters": 26157
+          },
+          {
+            "name": "Invitation to Tender (ITT)-Fuel Oil Flow meters for a period of 24 months.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=f0ba205c-cf8c-4fff-a9e0-e9a5f6b42383.pdf&downloadedFileName=Invitation+to+Tender+%28ITT%29-Fuel+Oil+Flow+meters+for+a+period+of+24+months.pdf",
+            "characters": 40000
+          }
+        ],
+        "limitations": [
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "AW2026/27/05",
+        "title": "SUPPLY AND DELIVER A NEW 2.5MVA 11KV/400V OIL IMMERSED TRANSFORMER FOR SANDILE WATER TREATMENT WORKS",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "water treatment"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Amatola Water Board",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E2326TSSERI-",
+        "title": "TRANSFORMER OIL INHIBITOR DOSING",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "dosing"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "10416904",
+        "title": "Refurbishment of Ferric Chloride and Coagulant Dosing Equipment at Rietvlei Water Purification Plant at Tshwane",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "dosing"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Rand Water",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "RFQ 135/2026",
+        "title": "SUPPLY AND DELIVERY OF SWIMMING POOL CHEMICALS AND EQUIPMENT FOR A PERIOD ENDING 30 JUNE 2027",
+        "client": "Prince Albert Municipality",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical",
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "51 OF 2026",
+        "title": "Supply and delivery of High voltage CTVT Metering Units",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Makhado Local Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "54 OF 2026",
+        "title": "Supply, Delivery, Installation and Commissioning of 2 x Oil filled 11kv ground mount metering unit",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Makhado Local Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "PR0016381",
+        "title": "REQUEST FOR ENERGY MANAGEMENT SERVICE PROVIDERS TO SUBMIT A QUOTATION TO AIDC FOR MONTHLY MONITORING OF THE EXISTING DLMS 3 PHASE 4 WIRE ONLINE SMART ELECTRICAL METERING FOR PERIOD OF 36 MONTH AT THE AUTOMOTIVE SUPPLER PARK, ROSSLYN PRETORIA.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Automotive Industry Development Centre (AIDC)",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3626GXMPKRI",
+        "title": "Supply, Installation, Commissioning, and Design of Coal Bunkers Unit 1 to 6 CO Gas Monitors and Interface to WinCC SCADA System at Kriel Power Station for a period of three months. It is estimated that tenderers should have a CIDB contractor grading of 7EP or higher, however 6EP Potentially Emerging Enterprises who satisfy criteria stated in the Tender Data may submit Tender offers.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "scada"
+            ],
+            "Monitor and display supply": [
+              "monitors"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3734DXMWP",
+        "title": "The Supply and Delivery of Metering Seals (Tool-less Seals) for various Eskom Distribution clusters on an as and when required basis for a period of 36 months",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "GM2026/226",
+        "title": "Supply, Delivery And Off-Loading Of Chemicals For Water And Wastewater Treatment For A Period Of 36 Months",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical",
+              "chemicals",
+              "water treatment"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Gamagara Local Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "NKO 53/2026",
+        "title": "SUPPLY AND DELIVERY OF CHEMICAL PRODUCTS FOR WATER AND SEWERAGE SCHEMES FOR NKOMAZI LOCAL MUNICIPALITY FOR A PERIOD OF FOR A PERIOD OF 36 MONTHS.",
+        "client": "Nkomazi Local Municipality",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical",
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "34981/TNP/2026-27-R",
+        "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SERVICING AND MAINTENANCE OF WATER TREATMENT PLANTS AND WATER PURIFICATION PLANTS WITHIN THE TSITSIKAMMA SECTION OF GARDEN ROUTE NATIONAL PARK FOR A PERIOD OF 36 MONTHS.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "water treatment"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "South African National Parks",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "00100225713",
+        "title": "Provision of an Imaging System for Nucleic acid/protein gels and Western blots for the Centre for Bioprocess Engineering Research, Department of Chemical Engineering, University of Cape Town (UCT) under the DSTI/KfW/SAMRC Support of development and production of vaccines in South Africa Project.",
+        "client": "Medical Research Council of South Africa",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "00100225712OR",
+        "title": "Supply and delivery of Spectrophotometer with microdrop capabilities for the Centre for Bioprocess Engineering Research, Department of Chemical Engineering, University of Cape Town (UCT) under the DSTI/KfW/SAMRC Support of development and production of vaccines in South Africa Project.",
+        "client": "Medical Research Council of South Africa",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "Bid 942 2026/2027",
+        "title": "SUPPLY, DELIVERY, INSTALLATION, COMMISSIONING, VALIDATION, AND USER TRAINING FOR A CONTINUOUS FLOW ANALYSER (CFA)",
+        "client": "Western Cape - Agriculture",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "analyser"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "RFQ 74934",
+        "title": "ANNUAL CHILLER AND COOLING TOWER SERVICES FOR A PERIOD OF 6 MONTHS AT OR TAMBO INTERNATIONAL AIRPORT.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling",
+              "chiller"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Airports Company of South Africa Limited",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "22134GGHNP/2026-27",
+        "title": "Appointment of a service provider for the maintenance of cooling, refrigeration and freezing equipment including replacement of parts for a period of three (3) years",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "South African National Parks",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3342GCDLETBIDDERS",
+        "title": "Publication of Names of Bidders in Respect of Advertised Competitive Bids for Provision of Plant Instrumentation Design and Commissioning services, including associated Electrical and Civil Designs and Commissioning services for all six (6) units at Lethabo Power Station Tender Number E3342GCDLET",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "instrumentation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3623GXMPGRO",
+        "title": "The supply and delivery of various control and instrumentation cables and related items for Grootvlei Power Station as and when required.",
+        "client": "ESKOM",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "instrumentation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "DPWFS (T) 007/2026",
+        "title": "APPOINTMENT OF SUITABLY QUALIFIED SUPPLIERS ON A PANEL FOR THE SUPPLY, DELIVERY AND OFF-LOADING OF CLEANING MATERIALS AND HYGIENIC PAPER PRODUCTS ON AN \u201cAS, WHEN AND WHERE NEEDED BASIS\u201d FOR A PERIOD OF THREE (3) YEARS ON BEHALF OF THE FREE STATE PROVINCIAL DEPARTMENT OF PUBLIC WORKS AND INFRASTRUCTURE.",
+        "client": "Free State - Public Works",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "RFQJW055NS26-27",
+        "title": "Repair of Ffennell Road Round Building (including Telemetry Wing) Roof",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "telemetry"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Johannesburg Water",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "KSIA8233/2026/RFP",
+        "title": "INSTALLATION OF AUTOMATED METER READING (AMR) SYSTEM FOR ELECTRICITY AND MAINTENANCE FOR A PERIOD OF 5 YEARS AT AIRPORTS COMPANY SOUTH AFRICA KING SHAKA INTERNATIONAL AIRPORT",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Airports Company of South Africa",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "RFQ-EUG-OCT-2026",
+        "title": "Request for quotation for Boilter retube and inspection",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "South African Nuclear Energy Corporation Limited",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "DFFE-B012(26-27)",
+        "title": "THE APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR A PERIOD OF 24 MONTHS TO DEVELOP A NATIONAL CHEMICALS PROFILE FOR SOUTH AFRICA, ON BEHALF OF THE DEPARTMENT OF FORESTRY, FISHERIES AND THE ENVIRONMENT (DFFE).",
+        "client": "National - Environment, Forestry and Fisheries",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "GPM 18-2026/27",
+        "title": "Tender to appoint professional service providers to supply, install, maintain, repair and upgrade of existing heating, ventilation, air conditioning and cooling systems city wide as and when required for a period of 3 years.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "City of Tshwane",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "WCGHIC0003/2026",
+        "title": "DELIVERY OF HEAT ENERGY IN THE FORM OF SATURATED PROCESS STEAM AND BOILER HOUSE MAINTENANCE WORK AT TYGERBERG HOSPITAL BOILER HOUSE, LENTEGEUR HOSPITAL BOILER HOUSE AND THE WESTERN CAPE COLLEGE OF NURSING, DEPARTMENT OF HEALTH AND WELLNESS, WESTERN CAPE GOVERNMENT FOR A THREE (3) YEAR PERIOD.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Western Cape - Health",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "RFB 3273/2026-(ERP No 523017)",
+        "title": "Supply and Delivery of Huawei Network Infrastructure Equipment with Huawei Support for Five (5) Years for the Western Cape Government (WCG), Department of the Premier - Centre for e-Innovation (CEI)",
+        "client": "State Information Technology Agency",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "strong_candidate",
+          "signals": {},
+          "reason": "Current capability rules match; specification and eligibility still require review"
+        },
+        "portfolios": [
+          "PHAKATHI"
+        ],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "TPL/2026/08/0578/10542/RFP",
+        "title": "ENGINEERING, PROCUREMENT AND CONSTRUCTION OF THE HOWICK PUMP STATION FIRE SYSTEM UPGRADE",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "instrumentation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Transnet SOC Ltd",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E1526GXMPHENR",
+        "title": "Supply and delivery of Laboratory Chemicals on an as and when required basis for a period of 05 years",
+        "client": "ESKOM",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "TP/2026/10/0002/115012/RFP",
+        "title": "RFP for Supply, Design, Development, Installation, Testing and Commissioning of the National Smart Metering System for the Electricity and Water at Transnet Property.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Transnet SOC Ltd",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "ALA/605/26/MP Re-advertisement",
+        "title": "TURNKEY PROPOSAL FOR THE DEVELOPMENT OF A WATER TREATMENT, RIVER PUMP STATION AND WATER BOTTLING PLANT FOR THE MPUMALANGA INTERNATIONAL FOOD MARKET AT THE CITY OF MBOMBELA LOCAL MUNICIPALITY",
+        "client": "Mpumalanga - Agriculture Rural Development and Land Administration",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "water treatment"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3585GXMWP",
+        "title": "The maintenance, outage repair services; the supply, transportation, erection and dismantling of scaffolding and insulation material for boiler pressure parts and high pressure pipework for 14 (fourteen) fossil fired power stations for a period of 5 (five) years.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "Re-advert014/MKLM/2025/2026",
+        "title": "Supply and delivery of water and wastewater treatment plant chemicals and plant optimization testing at Madikwe, Pella, Molatedi and Mogwase plants for a period of thirty-six (36) months on as and when required basis.",
+        "client": "Moses Kotane Local Municipality",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "8/2/2/464 (4SQ3SQPE) (2026-2029)",
+        "title": "BID 8/2/2/464 (4SQ3SQPE) (2026-2029): BID TO APPOINT A SERVICE PROVIDER FOR THE INSTALLATION AND MAINTENANCE OF FENCING FOR MIDVAAL LOCAL MUNICIPALITY ON AN AS AND WHEN REQUIRED BASIS FROM DATE OF APPOINTMENT UNTIL 30 JUNE 2029",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Midvaal Local Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "8/2/2/474 (2026-2029)",
+        "title": "8/2/2/474 (2026-2029) BID TO APPOINT A PANEL OF PROFESSIONAL SERVICE PROVIDERS FOR WATER USE LICENCE APPLICATIONS (WULA) AND ENVIRONMENTAL IMPACT ASSESSMENT (EIA) APPLICATIONS ON AN AS WHEN REQUIRED BASIS FROM DATE OF APPOINTMENT TO 30 JUNE 2029",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Midvaal Local Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "35023-5W",
+        "title": "Water metering project for eThekwini Municipality area of supply for a period of 36 months",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Ethekwini Metropolitan Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "TENDER 23/2026",
+        "title": "SERVICE AND REPAIR OF ALL ELECTRICAL, MECHANICAL AND TELEMETRY EQUIPMENT IN THE LANGEBERG MUNICIPALITY, FOR A PERIOD OF THREE (3) YEARS",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "telemetry"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Langeberg Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "GSDM 10/2026",
+        "title": "APPOINTMENT OF A PANEL OF SERVICE PROVIDERS FOR PROVISION OF PROFESSIONAL CHEMICAL WASTE DISPOSAL SERVICES TO THE GERT SIBANDE DISTRICT MUNICIPALITY WATER QUALITY LABORATORY AS AND WHEN REQUIRED FOR THE PERIOD OF 36 MONTHS.",
+        "client": "Gert Sibande District Municipality",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical",
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "NHBRC 11 2026",
+        "title": "REQUEST FOR PROPOSALS: APPOINTMENT OF A SUITABLE SERVICE PROVIDER FOR THE SUPPLY, INSTALLATION AND MAINTENANCE OF AN INTRUDER ALARMS SYSTEMS, MONITOR AND ARMED RESPONSE AT NHBRC TWENTY-TWO (22) OFFICES FOR A PERIOD OF THREE (03) YEARS",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "National Home Builders Registration Council",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "GMA/004/26",
+        "title": "Request for Proposals for a service provider to conduct Independent Socio-Economic monitor services for the Gautrain System for a period of five (5) years",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Gauteng - Gautrain Management Agency",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "DTP/RFP/14/PRO/05/2026",
+        "title": "Supply, Decommissioning, Delivery, Installation and Commissioning of Air-Cooled Chillers for Dube AgriZone Facilities",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chiller"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Dube Tradeport",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "CSIR RFQ No 9544/06/11/2026",
+        "title": "Request for Quotation (RFQ) For the provision of safety systems and upgrades for a Lithium-Ion Laboratory Environment at the CSIR Campus in Stellenbosch.",
+        "client": "Council for Scientific and Industrial Research (CSIR)",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical",
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "GSDM 07/2026",
+        "title": "APPOINTMENT OF A PANEL OF SERVICE PROVIDERS TO SUPPLY AND DELIVER REAGENTS AND CONSUMABLES FOR THE DISCRETE ANALYSER (GALLERY PLUS)TO THE GERT SIBANDE WATER QUALITY LABORATORY AS AND WHEN REQUIRED FOR THE PERIOD OF 36 MONTHS",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "analyser"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Gert Sibande District Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "ARC/71/02/2026/2",
+        "title": "APPOINTMENT OF A SERVICE PROVIDER APPOINTMENT OF A SERVICE PROVIDER TO FORMULATE, MANUFACTURE, TEST AND COMMERCIALISE A FUNGAL PRODUCT FOR THE BIOLOGICAL CONTROL OF THE TWO SPOTTED STINKBUG IN MACADAMIA",
+        "client": "Agricultural Research Council",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical",
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "TNPA/2026/08/0002/114747/RFP",
+        "title": "PROVISION OF PRESERVATION, CONDITION MONITORING, INSPECTION AND MAINTENANCE SERVICES FOR GE TM2500 GEN4 GAS TURBINE GENERATOR PACKAGES IN LONG-TERM STORAGE FOR A PERIOD OF ONE (1) YEAR",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "preservation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Transnet National Ports Authority",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3575GXMPKRI",
+        "title": "Provide Coating and Lining for Kriel Condensers, Coolers, associated large bore pipework, water boxes and tube sheets for a period of 5 years on an as and when required",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling",
+              "condenser"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "Tender 66/2026",
+        "title": "APPOINTMENT OF A PROFESSIONAL SERVICE PROVIDER FOR MANAGEMENT, OPERATION & MAINTENANCE OF POTCHEFSTROOM WATER TREATMENT WORKS AND ASSOCIATED BULK INFRASTRUCTURE FOR A PERIOD OF THREE(3) YEARS",
+        "client": "JB Marks Local Municipality",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "water treatment"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3628DXKZNOU",
+        "title": "The establishment of an enabling agreement for the provision of SPU Meter Reading Services for the various areas in KZN Operating Unit, in Central East Cluster for Distribution Division (on an as and when required basis) for a period of thirty-six (36) months.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "DTP/RFP/19/AGZ/08/2026",
+        "title": "Supply and installation of RO membrane, associated accessories, supply of spare parts, clean-in-place process, and ad-hoc maintenance for Dube AgriZone Water Treatment Works (AWTW)",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "water treatment"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Dube Tradeport",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "8/2/3/129RE (2027-2032)",
+        "title": "8/2/3/129RE (2027-2032) Bid for rendering of banking services for Midvaal Local Municipality for the period 01 April 2027 to 31 March 2032",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Monitor and display supply": [
+              "monitor"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed"
+        ],
+        "client": "Midvaal Local Municipality",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3481NTCSADX",
+        "title": "Procurement of Distribution / National Transmission Company of South Africa (Dx / NTCSA) Enterprise Historian solution.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "historian"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "No attachment links supplied by source"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "TPL/2026/07/0460/8583/RFP",
+        "title": "ENGINEERING, PROCUREMENT AND CONSTRUCTION OF THE WITBANK DEPOT FIRE SYSTEM UPGRADE",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "instrumentation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Transnet SOC Ltd",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "HD 05-2026/27",
+        "title": "Tender for the supply and delivery of specialized chemical and microbiological analyses as and when required over a three (3) year period",
+        "client": "City of Tshwane",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical",
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3373GXMPCAM",
+        "title": "E3373GXMPCAM MAINTENANCE OF CAMDEN POWER STATION COOLING TOWERS FOR A PERIOD OF 4 YEARS.",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3457GXMPGRO",
+        "title": "Supply and Delivery of Boiler Internal Tubing for Grootvlei Power Station Units 1 to 3 on an As-and-When-Required Basis",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E3331GXMPMAJ",
+        "title": "Provision of Boiler Refractory Service Outage at Majuba Power Station for 60 months",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "E2737GXMPKRI",
+        "title": "Open, inspect, issue inspection report, refurbish or replace non-return, Globe, Ball, AMOT, Butterfly, Wedge, Gate, Parallel Slide and Diaphragm valves of the boiler and turbine auxiliary systems at Kriel Power Station for a period of five years",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "ESKOM",
+        "source": "National Treasury"
+      },
+      {
+        "ref": "TENDER LIST - E1357GXMPLET",
+        "title": "BIDDERS LIST - CALIBRATION, SERVICE AND AD HOC MAINTENANCE OF CHEMICAL SERVICES LABORATORY EQUIPMENT FOR A PERIOD OF FIVE (5) YEARS AT LETHABO POWER STATION",
+        "client": "ESKOM",
+        "source": "National Treasury",
+        "url": "https://www.etenders.gov.za/Home/opportunities",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemical"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E2737GXMPKRI",
+        "title": "Open, inspect, issue inspection report, refurbish or\nreplace non-return, Globe, Ball, AMOT, Butterfly,Wedge, Gate, Parallel Slide and Diaphragm valves of boiler and turbine auxiliary systems at Kriel Power Station for a period of five years",
+        "client": "Eskom",
+        "source": "Eskom",
+        "url": "https://tenderbulletin.eskom.co.za/tender/94736",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3072GXMPARNBIDDERS",
+        "title": "E3072GXMPARN NAMES OF THE BIDDERS FOR SERVICE AND MAINTENANCE OF BOILER EMISSIONS GAS ANALYSERS FOR BOTH SOUTH AND NORTH STACK AT ARNOT POWER STATION FOR A PERIOD OF 4 YEARS",
+        "url": "https://tenderbulletin.eskom.co.za/tender/95866",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "No attachment links supplied by source"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3331GXMPMAJ",
+        "title": "Provision of Boiler Refractory Service Outage at Majuba Power Station for 60",
+        "client": "Eskom",
+        "source": "Eskom",
+        "url": "https://tenderbulletin.eskom.co.za/tender/95931",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "BIDDERSNAME1404GXPOU",
+        "title": "BIDDERS NAME FOR CONTROL AND INSTRUMENTATION SITE INSTALLATION WORKS FOR VANDERKLOOF HYDRO STATION",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96005",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "instrumentation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "No attachment links supplied by source"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3457GXMPGRO",
+        "title": "Supply and Delivery of Boiler Internal Tubing for Grootvlei Power Station Units 1 to 3 on an As-and-When-Required Basis",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96119",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3373GXMPCAM",
+        "title": "E3373GXMPCAM MAINTENANCE OF CAMDEN POWER STATION COOLING TOWERS FOR A PERIOD OF 4 YEARS",
+        "client": "Eskom",
+        "source": "Eskom",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96137",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3481NTCSADX",
+        "title": "Procurement of Distribution / National Transmission Company of South Africa (Dx / NTCSA) Enterprise Historian solution.",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96319",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "historian"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "No attachment links supplied by source"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3585GXMWP",
+        "title": "The maintenance, outage repair services; the supply, transportation, erection and dismantling of scaffolding and insulation material for boiler pressure parts and high pressure pipework for 14 (fourteen) fossil fired power stations for a period of 5 (five) years.",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96569",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E1526GXMPHENR",
+        "title": "Supply and delivery of Laboratory Chemicals on an as and when required basis for a period of 05 years",
+        "client": "Eskom",
+        "source": "Eskom",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96599",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "chemicals"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E1635CXMWPAward",
+        "title": "The upgrade and replacement of the Supervisory Control and Data Acquisition \n(SCADA) system at the Komati Water Scheme.",
+        "client": "Eskom",
+        "source": "Eskom",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96629",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "scada"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3342GCDLETBIDDERS",
+        "title": "Publication of Names of Bidders in Respect of Advertised Competitive Bids for Provision of Plant Instrumentation Design and Commissioning services, including associated Electrical and Civil Designs and Commissioning services for all six (6) units at Lethabo Power Station.",
+        "client": "Eskom",
+        "source": "Eskom",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96647",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "instrumentation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      },
+      {
+        "ref": "E3623GXMPGRO",
+        "title": "The Supply and delivery of various control and\ninstrumentation cables and related items for\nGrootvlei power station, as and when required.",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96652",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "instrumentation"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "No attachment links supplied by source"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3626GXMPKRI",
+        "title": "Supply, Installation, Commissioning, and Design of Coal Bunkers Unit 1 to 6 CO Gas Monitors and Interface to WinCC SCADA System at Kriel Power Station for a period of three months. It is estimated that tenderers should have a CIDB contractor grading of 7EP or higher, however 6EP Potentially Emerging Enterprises who satisfy criteria stated in the Tender Data may submit Tender offers.",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96688",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "scada"
+            ],
+            "Monitor and display supply": [
+              "monitors"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3734DXMWP",
+        "title": "The Supply and Delivery of Metering Seals (Tool-less Seals) for various Eskom Distribution clusters on an as and when required basis for a period of 36 months",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96691",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "metering"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E2326TSSERI",
+        "title": "TRANSFORMER OIL INHIBITOR DOSING",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96719",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "dosing"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "No attachment links supplied by source"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3729GXMPDUV",
+        "title": "Cooling Water and Potable water clarifier cleaning services",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96734",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Cooling-water process": [
+              "cooling"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [],
+        "limitations": [
+          "Document-check budget reached; manual review needed",
+          "Additional attachments not analysed"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3748GXMPHEN",
+        "title": "DESIGN AND REPLACEMENT OF FUEL OIL FLOW METERS FOR A PERIOD OF 24 MONTHS",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96750",
+        "portfolios": [
+          "PHAKATHI"
+        ],
+        "discovery": {
+          "tier": "strong_candidate",
+          "signals": {
+            "Process dosing and instrumentation": [
+              "flow meters"
+            ]
+          },
+          "reason": "Current capability rules match; specification and eligibility still require review"
+        },
+        "reason": "Specification/eligibility check required",
+        "documents_checked": [
+          {
+            "name": "Scope of Work- FUEL OIL INSTALLATION.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=c3b88d1f-e374-4137-a44a-8381b82db8be.pdf&downloadedFileName=Scope+of+Work-+FUEL+OIL+INSTALLATION.pdf",
+            "characters": 36465
+          },
+          {
+            "name": "Tender Technical Evaluation-Fuel Oil Flow Meters.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=0691bbbf-9648-4419-8374-b308f0ecbe4c.pdf&downloadedFileName=Tender+Technical+Evaluation-Fuel+Oil+Flow+Meters.pdf",
+            "characters": 26157
+          },
+          {
+            "name": "Invitation to Tender (ITT)-Fuel Oil Flow meters for a period of 24 months.pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=f0ba205c-cf8c-4fff-a9e0-e9a5f6b42383.pdf&downloadedFileName=Invitation+to+Tender+%28ITT%29-Fuel+Oil+Flow+meters+for+a+period+of+24+months.pdf",
+            "characters": 40000
+          }
+        ],
+        "limitations": [
+          "Additional attachments not analysed"
+        ],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "E3776GXMPGRO",
+        "title": "Boiler inspections and plant failure investigations for maintenance and outage at Grootvlei Power Station for a period of 5 years on as and when required basis.",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96790",
+        "portfolios": [],
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "reason": "Possible scope; listing/document evidence insufficient",
+        "documents_checked": [
+          {
+            "name": "Invitation to Tender (ITT).pdf",
+            "url": "https://www.etenders.gov.za/home/Download/?blobName=58296afd-9332-4aa1-a58c-2dc9a9a9cdb9.pdf&downloadedFileName=Invitation+to+Tender+%28ITT%29.pdf",
+            "characters": 40000
+          }
+        ],
+        "limitations": [],
+        "client": "Eskom",
+        "source": "Eskom"
+      },
+      {
+        "ref": "BiddersListE3127GXGP",
+        "title": "Bidders List _ Supply and Delivery of Boiler Tube Shields and Shield Clips to Lethabo Power\nStation for a five (5) year period on an \u201cas and when required\u201d basis",
+        "client": "Eskom",
+        "source": "Eskom",
+        "url": "https://tenderbulletin.eskom.co.za/tender/96811",
+        "discovery": {
+          "tier": "possible_candidate",
+          "signals": {
+            "Water and steam-cycle chemistry": [
+              "boiler"
+            ]
+          },
+          "reason": "Broad capability or attachment-name signal; retain for review"
+        },
+        "portfolios": [],
+        "reason": "Broader discovery signal; specification review needed",
+        "documents_checked": [],
+        "limitations": [
+          "Attachment scope not yet checked; retained to avoid silent rejection"
+        ]
+      }
     ],
-    "planned_opportunities": [
+    "source_health": [
+      {
+        "source": "Eskom Tender Bulletin",
+        "status": "success",
+        "records": 50,
+        "checked_at": "2026-11-03T20:46:22Z",
+        "error": null
+      },
+      {
+        "source": "Johannesburg Water",
+        "status": "success",
+        "records": 0,
+        "checked_at": "2026-11-03T20:21:24Z",
+        "error": null
+      },
+      {
+        "source": "Municipalities",
+        "status": "success",
+        "records": 46,
+        "checked_at": "2026-11-03T20:46:25Z",
+        "error": null
+      },
+      {
+        "source": "National Treasury",
+        "status": "success",
+        "records": 23,
+        "checked_at": "2026-11-03T20:46:28Z",
+        "error": null
+      },
+      {
+        "source": "SOEs",
+        "status": "success",
+        "records": 50,
+        "checked_at": "2026-11-03T20:46:21Z",
+        "error": null
+      },
+      {
+        "source": "Water Boards",
+        "status": "success",
+        "records": 52,
+        "checked_at": "2026-11-03T20:46:34Z",
+        "error": null
+      }
+    ],
+    "captured_notice_count": 2387,
+    "discovery_index_url": "/public/discovery-index.json",
+    "bid_statistics": {
+      "total_bids": 0,
+      "wins": 0,
+      "win_rate": 0
+    }
+  },
+  "tenders": [
+    {
+      "ref": "RQ-112799",
+      "title": "COMPUTER MONITOR 27 INCH",
+      "description": "COMPUTER MONITOR 27 INCH | Reference: RQ-112799 | Supplies: Computer Equipment | Request for Quotation | THIS RFQ IS VALID ONLY FOR SUPPLIERS WHO ARE REGISTERED ON THE SITA RFB 740-2026 TRANSVERSAL CONTRACT. ANY BID RECEIVED FROM A SUPPLIER WHO IS NOT REGISTERED ON SITA RFB 740-2026 WILL BE AUTOMATICALLY DISQUALIFIED",
+      "client": "Statistics South Africa",
+      "priority": "MEDIUM",
+      "score": 6.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-12-15",
+      "matched_keywords": [
+        "computer monitor"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
         {
-            "external_id": "TPP-729CD3D7AE7284EA1A8C9FF8",
-            "institution": "State Information Technology Agency",
-            "description": "Procurement for the Department of Defence. Huawei Switches to be procured for phase 2 and 3.",
-            "planned_advert_date": "2026-10-16",
-            "planned_closing_date": "2026-10-26",
-            "planned_award_date": "2027-01-29",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "huawei"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Direct Brand Routing: matched 'huawei'",
-            "matched_keywords": [
-                "huawei"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-CAC43A4CEAC0D3714F5BD835",
-            "institution": "State Information Technology Agency",
-            "description": "WCG CEI Huawei Network Equipment with support for 5 years",
-            "planned_advert_date": "2026-10-20",
-            "planned_closing_date": "2026-10-30",
-            "planned_award_date": "2027-02-01",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "huawei"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Direct Brand Routing: matched 'huawei'",
-            "matched_keywords": [
-                "huawei"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-D723163D77B053D67AF6DD1A",
-            "institution": "Overberg Water",
-            "description": "Calibration and verification of flow meters all schemes 36 months",
-            "planned_advert_date": "2026-10-15",
-            "planned_closing_date": "2026-10-30",
-            "planned_award_date": "2026-11-13",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "flow meters"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Phakathi Match: 1 keyword(s)",
-            "matched_keywords": [
-                "flow meters"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-AC7A4722F855D087C6855AE8",
-            "institution": "Mbombela Local Municipality",
-            "description": "Flow Proportional Sodium Hypochlorite Dosing System",
-            "planned_advert_date": "2026-10-30",
-            "planned_closing_date": "2026-11-27",
-            "planned_award_date": "2027-03-04",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "dosing system"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Phakathi Match: 1 keyword(s)",
-            "matched_keywords": [
-                "dosing system"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-F2018AF46E1D5E6A7AF9CB8A",
-            "institution": "uThukela Water (Pty) Ltd",
-            "description": "Maintenance of a chlorin dosing system for 36 months",
-            "planned_advert_date": "2026-09-04",
-            "planned_closing_date": "2026-10-05",
-            "planned_award_date": "2026-11-15",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "dosing system"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Phakathi Match: 1 keyword(s)",
-            "matched_keywords": [
-                "dosing system"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-6F81693D079645BACB3EE877",
-            "institution": "Public Works",
-            "description": "SERVICE,MAINTENANCE,REPAIRS AND REPLACEMENT OF AIR CONDITIONING, AIR CONDITIONING, AIR VENTILATION  EQUIPMENT AND (CHILLER) PLANT WATER TREATMENT TO VARIOUS AREAS WITHIN THE JURISDICTION OF JOHANNESBURG REGIONAL OFFICE FOR A PERIOD OF 36 MONTHS",
-            "planned_advert_date": "2026-10-16",
-            "planned_closing_date": "2026-11-16",
-            "planned_award_date": "2027-01-02",
-            "portfolios": [
-                "MEXEL"
-            ],
-            "companies": [
-                "Mexel"
-            ],
-            "capabilities": [
-                "Cooling-water chemistry"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "MEXEL",
-                    "capabilities": [
-                        "Cooling-water chemistry"
-                    ],
-                    "matched_keywords": [
-                        "chiller",
-                        "treatment",
-                        "water treatment"
-                    ],
-                    "reason": "Cooling-water product/process scope"
-                }
-            ],
-            "category": "MEXEL",
-            "classification_reason": "Competence Match (Profile B): chiller + water treatment",
-            "matched_keywords": [
-                "chiller",
-                "plant",
-                "treatment",
-                "water treatment"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-276B685EC62A22356C116CAF",
-            "institution": "State Information Technology Agency",
-            "description": "DSAC_Procurement of two (2) Huawei S8700-4 core switches",
-            "planned_advert_date": "2026-06-26",
-            "planned_closing_date": "2026-07-20",
-            "planned_award_date": "2026-08-25",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "huawei"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Direct Brand Routing: matched 'huawei'",
-            "matched_keywords": [
-                "huawei"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-E717DCB683589FA92030E608",
-            "institution": "uMngeni-uThukela Water",
-            "description": "Flow Proportional Sodium Hypochlorite Dosing System",
-            "planned_advert_date": "2026-10-30",
-            "planned_closing_date": "2026-11-27",
-            "planned_award_date": "2027-03-04",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "dosing system"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Phakathi Match: 1 keyword(s)",
-            "matched_keywords": [
-                "dosing system"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-1CA9CF1608063826F80313A3",
-            "institution": "Companies and Intellectual Property Commission",
-            "description": "Computer Monitors",
-            "planned_advert_date": "0001-01-01",
-            "planned_closing_date": "0001-01-01",
-            "planned_award_date": "0001-01-01",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "computer monitors"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Phakathi Match: 1 keyword(s)",
-            "matched_keywords": [
-                "computer monitors"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-1C3091F3C0B38213E507D7BF",
-            "institution": "Special Investigation Unit",
-            "description": "Appointment of a Service Provider to Supply, Deliver and Maintenance of Interactive Displays for a period of three years.",
-            "planned_advert_date": "2026-06-01",
-            "planned_closing_date": "2026-06-23",
-            "planned_award_date": "2026-08-14",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "interactive displays"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Phakathi Match: 1 keyword(s)",
-            "matched_keywords": [
-                "interactive displays"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
-        },
-        {
-            "external_id": "TPP-465895B05097A87ACEAA07AE",
-            "institution": "State Information Technology Agency",
-            "description": "Ad Hoc Supply of Network Devices on Huawei Framework Agreement for KZN Education over 36 months",
-            "planned_advert_date": "2026-05-04",
-            "planned_closing_date": "2026-05-15",
-            "planned_award_date": "2026-06-30",
-            "portfolios": [
-                "PHAKATHI"
-            ],
-            "companies": [
-                "Phakathi"
-            ],
-            "capabilities": [
-                "Equipment, instrumentation and integration"
-            ],
-            "portfolio_matches": [
-                {
-                    "portfolio": "PHAKATHI",
-                    "capabilities": [
-                        "Equipment, instrumentation and integration"
-                    ],
-                    "matched_keywords": [
-                        "huawei"
-                    ],
-                    "reason": "Specified equipment or process-integration scope"
-                }
-            ],
-            "category": "PHAKATHI",
-            "classification_reason": "Direct Brand Routing: matched 'huawei'",
-            "matched_keywords": [
-                "huawei"
-            ],
-            "lifecycle_stage": "OVERDUE",
-            "source": "National Treasury Procurement Plans",
-            "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans"
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "computer monitor"
+          ],
+          "reason": "Specified equipment or process-integration scope"
         }
-    ]
+      ]
+    },
+    {
+      "ref": "135G/2026/27",
+      "title": "THE SUPPLY, DELIVERY AND OFFLOADING OF ELECTROMAGNETIC, BATTERY OPERATED AND MECHANICAL FLOW METERS AND APPROACH AND TAIL PIPE SETS",
+      "description": "THE SUPPLY, DELIVERY AND OFFLOADING OF ELECTROMAGNETIC, BATTERY OPERATED AND MECHANICAL FLOW METERS AND APPROACH AND TAIL PIPE SETS | Reference: 135G/2026/27 | Supplies: General | Request for Bid(Open-Tender) | N/A",
+      "client": "City of Cape Town",
+      "priority": "MEDIUM",
+      "score": 6.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2027-02-04",
+      "matched_keywords": [
+        "flow meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "flow meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "E3778GXGPLET",
+      "title": "Supply and Delivery of Chemical Dosing Pumps to Lethabo Power Station for a five (5) year period on an \u201cas and when required\u201d basis.",
+      "description": "Supply and Delivery of Chemical Dosing Pumps to Lethabo Power Station for a five (5) year period on an \u201cas and when required\u201d basis. | Reference: E3778GXGPLET | Services: General | Request for Bid(Open-Tender) | N/A",
+      "client": "ESKOM",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2027-01-18",
+      "matched_keywords": [
+        "chemical dosing"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "chemical dosing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "E3748GXMPHEN",
+      "title": "DESIGN AND REPLACEMENT OF FUEL OIL FLOW METERS FOR A PERIOD OF 24 MONTHS",
+      "description": "DESIGN AND REPLACEMENT OF FUEL OIL FLOW METERS FOR A PERIOD OF 24 MONTHS | Reference: E3748GXMPHEN | Architectural and engineering activities; technical testing and analysis | Request for Bid(Open-Tender) | N/A",
+      "client": "ESKOM",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-12-02",
+      "matched_keywords": [
+        "flow meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "flow meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "RFQJW054NS26-27",
+      "title": "Supply and Delivery of Huawei Idea Hub ES2 86\" (IHE3-86SA) or equivalent x3",
+      "description": "Supply and Delivery of Huawei Idea Hub ES2 86\" (IHE3-86SA) or equivalent x3 | Reference: RFQJW054NS26-27 | Supplies: Computer Equipment | Request for Quotation | N/A",
+      "client": "Johannesburg Water",
+      "priority": "MEDIUM",
+      "score": 6.8,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-10-28",
+      "matched_keywords": [
+        "huawei"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "RFB 3273/2026-(ERP NO 523017)",
+      "title": "Supply and Delivery of Huawei Network Infrastructure Equipment with Huawei Support for Five (5) Years for the Western Cape Government (WCG), Department of the Premier - Centre for e-Innovation (CEI)",
+      "description": "Supply and Delivery of Huawei Network Infrastructure Equipment with Huawei Support for Five (5) Years for the Western Cape Government (WCG), Department of the Premier - Centre for e-Innovation (CEI) | Reference: RFB 3273/2026-(ERP No 523017) | Information service activities | Request for Bid(Open-Tender) | N/A",
+      "client": "State Information Technology Agency",
+      "priority": "MEDIUM",
+      "score": 6.8,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-11-06",
+      "matched_keywords": [
+        "huawei"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "E3455GXMPGRO",
+      "title": "The supply, delivery and dosing of Cooling water chemicals Grootvlei Power Station.",
+      "description": "The supply, delivery and dosing of Cooling water chemicals Grootvlei Power Station. | Reference: E3455GXMPGRO | Manufacture of chemicals and chemical products | Request for Bid(Open-Tender) | All submissions to be made at https://etendering.eskom.co.za",
+      "client": "ESKOM",
+      "priority": "HIGH",
+      "score": 8.8,
+      "category": "MEXEL",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Mexel",
+      "closing_date": "2026-10-05",
+      "matched_keywords": [
+        "cooling water",
+        "dosing"
+      ],
+      "portfolios": [
+        "MEXEL"
+      ],
+      "companies": [
+        "Mexel"
+      ],
+      "capabilities": [
+        "Dosing and process monitoring"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "MEXEL",
+          "capabilities": [
+            "Dosing and process monitoring"
+          ],
+          "matched_keywords": [
+            "cooling water",
+            "dosing"
+          ],
+          "reason": "Cooling-water product/process scope"
+        }
+      ]
+    },
+    {
+      "ref": "RFQ - 12353",
+      "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY OF FIFTY-FIVE (55) LICENSES FOR THE HUAWEI AR651-8W-P ROUTERS",
+      "description": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY OF FIFTY-FIVE (55) LICENSES FOR THE HUAWEI AR651-8W-P ROUTERS | Reference: RFQ - 12353 | Information and communication | Request for Quotation | \u2022 Submission of fully completed SBD1 (Invitation to Bid), \u2022 Submission of a quotation on the company letterhead, \u2022 Submission of fully completed SBD 4 (Bidder\u2019s disclosure), \u2022 Submission of fully completed SBD 6.1 \u2022 CSD Report \u2022 Valid Tax Pin or Certificate \u2022 Certified copy of BBBEE",
+      "client": "Broadband Infraco SOC",
+      "priority": "MEDIUM",
+      "score": 6.8,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-09-16",
+      "matched_keywords": [
+        "huawei"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "NT001",
+      "title": "Supply of Cooling Water Treatment Chemicals",
+      "description": "Supply of Cooling Water Treatment Chemicals",
+      "client": "Eskom Holdings",
+      "priority": "HIGH",
+      "score": 8.8,
+      "category": "MEXEL",
+      "source": "Power",
+      "url": "https://www.google.com/search?q=NT001%20Supply%20of%20Cooling%20Water%20Treatment%20Chemic%20tender%20site%3Agov.za",
+      "company": "Mexel",
+      "closing_date": "2025-12-15",
+      "matched_keywords": [
+        "cooling water",
+        "treatment",
+        "treatment chemicals",
+        "water treatment"
+      ],
+      "portfolios": [
+        "MEXEL"
+      ],
+      "companies": [
+        "Mexel"
+      ],
+      "capabilities": [
+        "Cooling-water chemistry"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "MEXEL",
+          "capabilities": [
+            "Cooling-water chemistry"
+          ],
+          "matched_keywords": [
+            "cooling water",
+            "treatment",
+            "treatment chemicals",
+            "water treatment"
+          ],
+          "reason": "Cooling-water product/process scope"
+        }
+      ]
+    },
+    {
+      "ref": "NT004",
+      "title": "Boiler Water Treatment Services",
+      "description": "Boiler Water Treatment Services",
+      "client": "Sasol",
+      "priority": "HIGH",
+      "score": 8.4,
+      "category": "PHAKATHI",
+      "source": "Petrochemical",
+      "url": "https://www.google.com/search?q=NT004%20Boiler%20Water%20Treatment%20Services%20tender%20site%3Agov.za",
+      "company": "Phakathi",
+      "closing_date": "2025-12-22",
+      "matched_keywords": [
+        "boiler water treatment"
+      ],
+      "portfolios": [
+        "REICON_ODACON"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Water and steam-cycle chemistry"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "REICON_ODACON",
+          "capabilities": [
+            "Water and steam-cycle chemistry"
+          ],
+          "matched_keywords": [
+            "boiler",
+            "boiler water treatment"
+          ],
+          "reason": "REICON/ODACON chemistry scope; delivered through Phakathi"
+        }
+      ]
+    }
+  ],
+  "planned_opportunities": [
+    {
+      "external_id": "TPP-1CA9CF1608063826F80313A3",
+      "institution": "Companies and Intellectual Property Commission",
+      "description": "Computer Monitors",
+      "planned_advert_date": "0001-01-01",
+      "planned_closing_date": "0001-01-01",
+      "planned_award_date": "0001-01-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "computer monitors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-11-05 06:03:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "computer monitors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-465895B05097A87ACEAA07AE",
+      "institution": "State Information Technology Agency",
+      "description": "Ad Hoc Supply of Network Devices on Huawei Framework Agreement for KZN Education over 36 months",
+      "planned_advert_date": "2026-05-04",
+      "planned_closing_date": "2026-05-15",
+      "planned_award_date": "2026-06-30",
+      "category": "PHAKATHI",
+      "classification_reason": "Direct Brand Routing: matched 'huawei'",
+      "matched_keywords": [
+        "huawei"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-08-13 13:40:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-1C3091F3C0B38213E507D7BF",
+      "institution": "Special Investigation Unit",
+      "description": "Appointment of a Service Provider to Supply, Deliver and Maintenance of Interactive Displays for a period of three years.",
+      "planned_advert_date": "2026-06-01",
+      "planned_closing_date": "2026-06-23",
+      "planned_award_date": "2026-08-14",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "interactive displays"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-11-05 06:03:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "interactive displays"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-276B685EC62A22356C116CAF",
+      "institution": "State Information Technology Agency",
+      "description": "DSAC_Procurement of two (2) Huawei S8700-4 core switches",
+      "planned_advert_date": "2026-06-26",
+      "planned_closing_date": "2026-07-20",
+      "planned_award_date": "2026-08-25",
+      "category": "PHAKATHI",
+      "classification_reason": "Direct Brand Routing: matched 'huawei'",
+      "matched_keywords": [
+        "huawei"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-08-13 13:40:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-F2018AF46E1D5E6A7AF9CB8A",
+      "institution": "uThukela Water (Pty) Ltd",
+      "description": "Maintenance of a chlorin dosing system for 36 months",
+      "planned_advert_date": "2026-09-04",
+      "planned_closing_date": "2026-10-05",
+      "planned_award_date": "2026-11-15",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "dosing system"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-11-05 06:03:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "dosing system"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-D723163D77B053D67AF6DD1A",
+      "institution": "Overberg Water",
+      "description": "Calibration and verification of flow meters all schemes 36 months",
+      "planned_advert_date": "2026-10-15",
+      "planned_closing_date": "2026-10-30",
+      "planned_award_date": "2026-11-13",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "flow meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-11-05 06:03:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "flow meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-6F81693D079645BACB3EE877",
+      "institution": "Public Works",
+      "description": "SERVICE,MAINTENANCE,REPAIRS AND REPLACEMENT OF AIR CONDITIONING, AIR CONDITIONING, AIR VENTILATION  EQUIPMENT AND (CHILLER) PLANT WATER TREATMENT TO VARIOUS AREAS WITHIN THE JURISDICTION OF JOHANNESBURG REGIONAL OFFICE FOR A PERIOD OF 36 MONTHS",
+      "planned_advert_date": "2026-10-16",
+      "planned_closing_date": "2026-11-16",
+      "planned_award_date": "2027-01-02",
+      "category": "MEXEL",
+      "classification_reason": "Competence Match (Profile B): chiller + water treatment",
+      "matched_keywords": [
+        "chiller",
+        "plant",
+        "treatment",
+        "water treatment"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-08-19 06:10:55",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "MEXEL"
+      ],
+      "companies": [
+        "Mexel"
+      ],
+      "capabilities": [
+        "Cooling-water chemistry"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "MEXEL",
+          "capabilities": [
+            "Cooling-water chemistry"
+          ],
+          "matched_keywords": [
+            "chiller",
+            "treatment",
+            "water treatment"
+          ],
+          "reason": "Cooling-water product/process scope"
+        }
+      ],
+      "company": "Mexel"
+    },
+    {
+      "external_id": "TPP-729CD3D7AE7284EA1A8C9FF8",
+      "institution": "State Information Technology Agency",
+      "description": "Procurement for the Department of Defence. Huawei Switches to be procured for phase 2 and 3.",
+      "planned_advert_date": "2026-10-16",
+      "planned_closing_date": "2026-10-26",
+      "planned_award_date": "2027-01-29",
+      "category": "PHAKATHI",
+      "classification_reason": "Direct Brand Routing: matched 'huawei'",
+      "matched_keywords": [
+        "huawei"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-10-20 06:03:04",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-CAC43A4CEAC0D3714F5BD835",
+      "institution": "State Information Technology Agency",
+      "description": "WCG CEI Huawei Network Equipment with support for 5 years",
+      "planned_advert_date": "2026-10-20",
+      "planned_closing_date": "2026-10-30",
+      "planned_award_date": "2027-02-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Direct Brand Routing: matched 'huawei'",
+      "matched_keywords": [
+        "huawei"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-10-20 06:03:04",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-AC7A4722F855D087C6855AE8",
+      "institution": "Mbombela Local Municipality",
+      "description": "Flow Proportional Sodium Hypochlorite Dosing System",
+      "planned_advert_date": "2026-10-30",
+      "planned_closing_date": "2026-11-27",
+      "planned_award_date": "2027-03-04",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "dosing system"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-11-05 06:03:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "dosing system"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-E717DCB683589FA92030E608",
+      "institution": "uMngeni-uThukela Water",
+      "description": "Flow Proportional Sodium Hypochlorite Dosing System",
+      "planned_advert_date": "2026-10-30",
+      "planned_closing_date": "2026-11-27",
+      "planned_award_date": "2027-03-04",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "dosing system"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-11-05 06:03:23",
+      "last_seen_at": "2026-12-10 06:27:51",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "dosing system"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    }
+  ]
 }
