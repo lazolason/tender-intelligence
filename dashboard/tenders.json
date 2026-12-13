@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_sync": "2026-12-13 12:23",
+    "last_sync": "2026-12-13 12:25",
     "snapshot_origin": "local_database",
     "next_run": "Daily 08:00",
     "tender_count": 10,
-    "last_update": "2026-12-13T12:23:57.061012",
+    "last_update": "2026-12-13T12:25:32.799357",
     "planned_opportunity_count": 11,
     "data_as_of": "2026-12-10",
     "checked_at": "2026-11-04T16:57:32.880462+00:00",
