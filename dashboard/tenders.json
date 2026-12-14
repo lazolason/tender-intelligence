@@ -1,12 +1,12 @@
 {
   "meta": {
-    "last_sync": "2026-12-13 12:34",
+    "last_sync": "2026-12-14 08:02",
     "snapshot_origin": "local_database",
     "next_run": "Daily 08:00",
-    "tender_count": 10,
-    "last_update": "2026-12-13T12:34:45.619800",
-    "planned_opportunity_count": 11,
-    "data_as_of": "2026-12-10",
+    "tender_count": 25,
+    "last_update": "2026-12-14T08:02:18.487493",
+    "planned_opportunity_count": 46,
+    "data_as_of": "2026-12-14",
     "checked_at": "2026-11-04T16:57:32.880462+00:00",
     "review_queue": [
       {
@@ -2126,6 +2126,563 @@
   },
   "tenders": [
     {
+      "ref": "RFB 3301/ 2026 - (ERP NO 530015)",
+      "title": "Appointment of a Service Provider to Provide a New Integrated Video Conferencing and Audio-Visual Solution for SAPS UBUNYE Auditorium.The Closing Date Has Being Extended Till 19 January 2027",
+      "description": "Appointment of a Service Provider to Provide a New Integrated Video Conferencing and Audio-Visual Solution for SAPS UBUNYE Auditorium.The Closing Date Has Being Extended Till 19 January 2027 | Reference: RFB 3301/ 2026 - (ERP No 530015) | Information service activities | Request for Bid(Open-Tender) | N/A",
+      "client": "State Information Technology Agency",
+      "priority": "MEDIUM",
+      "score": 6.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2027-01-19",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "SMART METER SUPPLIER ENGAGEMENT FORUM- DOCUMENTS",
+      "title": "Presentation and all documents from the Supply of Smart Meters \u2013 Suppliers Engagement forum meeting",
+      "description": "Presentation and all documents from the Supply of Smart Meters \u2013 Suppliers Engagement forum meeting | Reference: Smart Meter Supplier Engagement Forum- documents | Supplies: Electrical Equipment | Participation | Please check tender portals for updates and new smart meter tenders or communication.",
+      "client": "ESKOM",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2030-03-29",
+      "matched_keywords": [
+        "smart meter",
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meter",
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "ID(E)10/10/2627",
+      "title": "Request for Proposals for Infrastructure Off-Balance Sheet Financing for: Electricity prepaid smart meters, Bulk infrastructure for electricity, Financing for Eskom accounts",
+      "description": "Request for Proposals for Infrastructure Off-Balance Sheet Financing for: Electricity prepaid smart meters, Bulk infrastructure for electricity, Financing for Eskom accounts | Reference: ID(E)10/10/2627 | Financial service activities, except insurance and pension funding | Request for Proposal | N/A",
+      "client": "Merafong Local Municipality",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2027-01-21",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "ID(E)11/10/2627",
+      "title": "Request for Proposals for Infrastructure Off-Balance Sheet Financing for: Water prepaid smart meters, Bulk infrastructure for sewer and water, Financing for Rand Water accounts.",
+      "description": "Request for Proposals for Infrastructure Off-Balance Sheet Financing for: Water prepaid smart meters, Bulk infrastructure for sewer and water, Financing for Rand Water accounts. | Reference: ID(E)11/10/2627 | Financial service activities, except insurance and pension funding | Request for Proposal | N/A",
+      "client": "Merafong Local Municipality",
+      "priority": "HIGH",
+      "score": 7.4,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2027-01-21",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "ELM 09/2027",
+      "title": "APPOINTMENT OF A SERVICE PROVIDER TO PROVIDE WATER AND ELECTRICITY METER READINGS AND RELATED SERVICES TO EMALAHLENI LOCAL MUNICIPALITY FOR THE PERIOD OF 36 (THIRTY-SIX) MONTHS.",
+      "description": "APPOINTMENT OF A SERVICE PROVIDER TO PROVIDE WATER AND ELECTRICITY METER READINGS AND RELATED SERVICES TO EMALAHLENI LOCAL MUNICIPALITY FOR THE PERIOD OF 36 (THIRTY-SIX) MONTHS. | Reference: ELM 09/2027 | Other service activities | Request for Bid(Open-Tender) | N/A",
+      "client": "Emalahleni Local Municipality",
+      "priority": "HIGH",
+      "score": 7.0,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-12-14",
+      "matched_keywords": [
+        "electricity meter"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "electricity meter"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "Q04 03/12/2026",
+      "title": "Supply and delivery of 45 Smart Electricity Meters CT's for business in Hotazel (Re-Advert)",
+      "description": "Supply and delivery of 45 Smart Electricity Meters CT's for business in Hotazel (Re-Advert) | Reference: Q04 03/12/2026 | Services: Electrical | Request for Quotation | Make sure your documents reach the Municipality's tender box before the closing date and time",
+      "client": "Joe Morolong Local Municipality",
+      "priority": "HIGH",
+      "score": 7.0,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-12-15",
+      "matched_keywords": [
+        "electricity meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "electricity meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "RFQJW0130DM26",
+      "title": "RFQJW0130DM26 - Supply of Hydrostatic Pressure Level Sensors",
+      "description": "RFQJW0130DM26 - Supply of Hydrostatic Pressure Level Sensors | Reference: RFQJW0130DM26 | Water supply; sewerage, waste management and remediation activities | Request for Quotation | N/A",
+      "client": "Johannesburg Water",
+      "priority": "MEDIUM",
+      "score": 6.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2026-12-17",
+      "matched_keywords": [
+        "level sensors"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "level sensors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "BID - 2681GS",
+      "title": "CITY POWER JOHANNESBURG (PTY) LTD Bidders are hereby invited for the following bid : SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED SECURITY SYSTEM NETWORK SWITCHES, RECORDERS AND VIDEO WALL",
+      "description": "CITY POWER JOHANNESBURG (PTY) LTD Bidders are hereby invited for the following bid : SUPPLY, INSTALLATION AND COMMISSIONING OF INTEGRATED SECURITY SYSTEM NETWORK SWITCHES, RECORDERS AND VIDEO WALL | Reference: BID - 2681GS | Supplies: Computer Equipment | Request for Bid(Open-Tender) | 1. Enterprise owned by black people with at least 30% shareholding \u2022 30% black people ownership = 5 points \u2022 Less than 30% black women ownership = 0 points Provide a valid and certified copy (not older than three (3) months) of BEE certificate / sworn affidavit, consolidated B-BBEE certificate from verification agency if bidder is JV/consortium and certified copies (not older than three (3) months of ID copies of owners) 5",
+      "client": "City Power \u2013 Johannesburg",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2027-02-15",
+      "matched_keywords": [
+        "video wall"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video wall"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "MWP2473DXREGRET",
+      "title": "REGRER LETTER \nTEAP PROCESS FOR MANUFACTURING AND SUPPLY OF SMART\nMETERS FOR ALL DISTRIBUTION CLUSTERS FOR A PERIOD OF 3\nYEARS ON AN \u201cAS AND WHEN\u201d REQUIRED BASIS",
+      "description": "Regret letter TEAP PROCESS FOR MANUFACTURING AND SUPPLY OF SMART\nMETERS FOR ALL DISTRIBUTION CLUSTERS FOR A PERIOD OF 3\nYEARS ON AN \u201cAS AND WHEN\u201d REQUIRED BASIS",
+      "client": "Eskom",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "Eskom",
+      "url": "https://tenderbulletin.eskom.co.za/tender/90998",
+      "company": "Phakathi",
+      "closing_date": "2027-03-01T10:00:00",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "SUPPLIERENGAGEMENTUP",
+      "title": "updated \nEskom Distribution cordially invites you to the Smart Meter Suppliers Engagement Forum\n\nDate : 24 January 2025",
+      "description": "updated\nEskom Distribution cordially invites you to the Smart Meter Suppliers Engagement Forum\n\nDate : 24 January 2025",
+      "client": "Eskom",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "Eskom",
+      "url": "https://tenderbulletin.eskom.co.za/tender/91001",
+      "company": "Phakathi",
+      "closing_date": "2029-01-24T17:00:00",
+      "matched_keywords": [
+        "smart meter"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meter"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "E2778DXGOUBIDDERLIST",
+      "title": "E2778DXGOU - Bidders List for Installation of Smart Meters to reduce the number of customers affected by Load reduction for a period of 1 (one) year on an \u201cas and when\u201d required basis.",
+      "description": "E2778DXGOUBidders List - Installation of Smart Meters to reduce the number of customers affected by Load reduction for a period of 1 (one) year on an \u201cas and when\u201d required basis. | Reference: E2778DXGOUBidderslist | Electricity, gas, steam and air conditioning | Request for Bid(Open-Tender) | N/A",
+      "client": "Eskom",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "Eskom",
+      "url": "https://tenderbulletin.eskom.co.za/tender/95307",
+      "company": "Phakathi",
+      "closing_date": "2026-12-31T10:00:00",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "E1470DXFSOU4",
+      "title": "Tender Extension: Establishing an Enabling Agreement with a maximum of 20 contractors for the removal and replacement of existing meters with Smart Meters in the Free State Operating Unit on an \u201cas and when\u201d required basis for a period of 36 months",
+      "description": "Tender Extension: Establishing an Enabling Agreement with a maximum of 20 contractors for the removal and replacement of existing meters with Smart Meters in the Free State Operating Unit on an \u201cas and when\u201d required basis for a period of 36 months",
+      "client": "Eskom",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "Eskom",
+      "url": "https://tenderbulletin.eskom.co.za/tender/96436",
+      "company": "Phakathi",
+      "closing_date": "2027-01-31T10:00:00",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "E3302DXKZNOUBIDDERS",
+      "title": "Bidders List - The establishment of an enabling agreement with a panel of 20 service providers for the\nprovision of auditing, capturing, disconnections, reconnections and replacement of prepaid,\nfaulty and tampered meters with smart meters for the Central East Cluster (Kwa-Zulu Natal\nOperating Unit and Free State Operating Unit) on an \u2018as and when\u2019 required basis for a\nperiod of thirty-six (36) mo",
+      "description": "Bidders List - The establishment of an enabling agreement with a panel of 20 service providers for the\nprovision of auditing, capturing, disconnections, reconnections and replacement of prepaid,\nfaulty and tampered meters with smart meters for the Central East Cluster (Kwa-Zulu Natal\nOperating Unit and Free State Operating Unit) on an \u2018as and when\u2019 required basis for a\nperiod of thirty-six (36) mo",
+      "client": "Eskom",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "Eskom",
+      "url": "https://tenderbulletin.eskom.co.za/tender/96479",
+      "company": "Phakathi",
+      "closing_date": "2026-12-31T10:00:00",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "E3783DXLIMOU",
+      "title": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data\nconcentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole\ntop split metering kiosks, secure pole mount DC kiosk and all associated accessories\nincluding the decommissioning, scrapping and disposal of existing meters for the Distribution\nDivision in the LimLanga cluster",
+      "description": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data concentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole top split metering kiosks, secure pole mount DC kiosk and all associated accessories including the decommissioning, scrapping and disposal of existing meters for the Distribution Division in the LimLanga cluster for a period of 2 years. | Reference: E3783DXLIMOU | Electricity, gas, steam and air conditioning | Request for Bid(Open-Tender) | N/A",
+      "client": "Eskom",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "Eskom",
+      "url": "https://tenderbulletin.eskom.co.za/tender/96833",
+      "company": "Phakathi",
+      "closing_date": "2027-01-12T10:00:00",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
+      "ref": "QCTO 04/2026",
+      "title": "THE APPOINTMENT OF A SUITABLE AND EXPERIENCED SERVICE PROVIDER FOR SUPPLY, INSTALLATION AND MAINTENANCE OF VIDEO CONFERENCING EQUIPMENT",
+      "description": "THE APPOINTMENT OF A SUITABLE AND EXPERIENCED SERVICE PROVIDER FOR SUPPLY, INSTALLATION AND MAINTENANCE OF VIDEO CONFERENCING EQUIPMENT | Reference: QCTO 04/2026 | Services: Professional | Request for Bid(Open-Tender) | N/A",
+      "client": "Quality Council for Trades and Occupations",
+      "priority": "MEDIUM",
+      "score": 6.2,
+      "category": "PHAKATHI",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "company": "Phakathi",
+      "closing_date": "2027-01-22",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
       "ref": "RQ-112799",
       "title": "COMPUTER MONITOR 27 INCH",
       "description": "COMPUTER MONITOR 27 INCH | Reference: RQ-112799 | Supplies: Computer Equipment | Request for Quotation | THIS RFQ IS VALID ONLY FOR SUPPLIERS WHO ARE REGISTERED ON THE SITA RFB 740-2026 TRANSVERSAL CONTRACT. ANY BID RECEIVED FROM A SUPPLIER WHO IS NOT REGISTERED ON SITA RFB 740-2026 WILL BE AUTOMATICALLY DISQUALIFIED",
@@ -2164,14 +2721,14 @@
     },
     {
       "ref": "135G/2026/27",
-      "title": "THE SUPPLY, DELIVERY AND OFFLOADING OF ELECTROMAGNETIC, BATTERY OPERATED AND MECHANICAL FLOW METERS AND APPROACH AND TAIL PIPE SETS",
+      "title": "The supply, delivery and offloading of\r\nelectromagnetic, battery operated and mechanical flow meters...",
       "description": "THE SUPPLY, DELIVERY AND OFFLOADING OF ELECTROMAGNETIC, BATTERY OPERATED AND MECHANICAL FLOW METERS AND APPROACH AND TAIL PIPE SETS | Reference: 135G/2026/27 | Supplies: General | Request for Bid(Open-Tender) | N/A",
       "client": "City of Cape Town",
       "priority": "MEDIUM",
       "score": 6.2,
       "category": "PHAKATHI",
-      "source": "National Treasury",
-      "url": "https://www.etenders.gov.za/Home/opportunities",
+      "source": "City of Cape Town",
+      "url": "https://www.google.com/search?q=135G/2026/27%20The%20supply%2C%20delivery%20and%20offloading%20of%0D%0A%20tender%20site%3Agov.za",
       "company": "Phakathi",
       "closing_date": "2027-02-04",
       "matched_keywords": [
@@ -2525,7 +3082,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2543,6 +3100,609 @@
           ],
           "matched_keywords": [
             "computer monitors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-A4D2258C5C95639339AD624E",
+      "institution": "Kwazulu Natal - Education",
+      "description": "Workshop materials(4x Data Projectors)",
+      "planned_advert_date": "0001-01-01",
+      "planned_closing_date": "0001-01-01",
+      "planned_award_date": "0001-01-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-FF83FB79262FEC9ADD3A66E8",
+      "institution": "Kwazulu Natal - Education",
+      "description": "4 Data Projectors, 4 projection screens, photocopier",
+      "planned_advert_date": "0001-01-01",
+      "planned_closing_date": "0001-01-01",
+      "planned_award_date": "0001-01-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-E5F39B405E6620E54BBC1F96",
+      "institution": "Eastern Cape - Cooperative Governance  and Traditional Affairs",
+      "description": "Procurement for supply, installation, configuration, maintenance and support of video conferencing and audio-visual solution for eastern cape cooperative governance and traditional affairs provincial disaster management centre",
+      "planned_advert_date": "2024-06-20",
+      "planned_closing_date": "2024-06-21",
+      "planned_award_date": "2026-04-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-544AD5612166CBA7ECE08C7B",
+      "institution": "Eastern Cape - Health",
+      "description": "Supply and Delivery of IT Equipment (Desktops, Laptops, Projectors, nurse Carts,  and accessories) for the ECDoH for 36 months",
+      "planned_advert_date": "2024-07-19",
+      "planned_closing_date": "2024-08-09",
+      "planned_award_date": "2025-04-26",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-AACB7B66A2CE676550439B28",
+      "institution": "Human Settlements",
+      "description": "Annex AB_  1160_001- TE Mobile_Desktop Video Conferencing Services",
+      "planned_advert_date": "2026-02-12",
+      "planned_closing_date": "2026-02-27",
+      "planned_award_date": "2026-03-31",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-D4EAF5A29CE2E31B88074B21",
+      "institution": "Safety and Security Sector Education and Training Authority (Sasseta)",
+      "description": "Deliver, Configure, install, support and maintenance of Audio-Visual VC Solutions & Digital Signage in Boardrooms and Common Areas",
+      "planned_advert_date": "2026-04-03",
+      "planned_closing_date": "2026-04-28",
+      "planned_award_date": "2026-06-05",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "digital signage"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "digital signage"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-C27727A0010C6DDAA603F199",
+      "institution": "Eastern Cape - Health",
+      "description": "Procurement of Targeted  Skills programmes in response to the 4th Industrial Revolution (End User Computing (Basic, Intermediate and Advanced) Systems Development, Technical Support and other related Information Technology specialist trainings)  Telemedicine, E-learning and Multimedia and video conferencing, Microsoft Certified Systems Engineer, Cisco Certified Network Associates for a period of 3 years in a rate based contract.",
+      "planned_advert_date": "2026-04-10",
+      "planned_closing_date": "2026-05-08",
+      "planned_award_date": "2026-09-08",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "industrial",
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-F718052EC219184ACD1348B1",
+      "institution": "South African Weather Service",
+      "description": "Video Wall and Graphic display conference - Forecasters",
+      "planned_advert_date": "2026-04-17",
+      "planned_closing_date": "2026-05-11",
+      "planned_award_date": "2026-06-16",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video wall"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video wall"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-5A5764212C7F1F74504A4A62",
+      "institution": "Limpopo - Education",
+      "description": "Laptops, Computers, Projectors and Computer Peripherals for schools and  EMIS Officers",
+      "planned_advert_date": "2026-04-20",
+      "planned_closing_date": "2026-05-18",
+      "planned_award_date": "2026-06-18",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-2DD6BF11CEC5EAEE1CB02E08",
+      "institution": "Free State - Education",
+      "description": "7 Schools are targeted and supported with 1 x Charging trolley, 40 x Laptops, 1 x Data Projector and 1 x Power Station for full solution Coding and Robotics Grade 8 and 9",
+      "planned_advert_date": "2026-04-21",
+      "planned_closing_date": "2026-05-21",
+      "planned_award_date": "2026-08-24",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projector"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projector"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-CEEB01BC261848FE488C3802",
+      "institution": "National Home Builders Registration Council",
+      "description": "Implementation of Video Conferencing Solution for virtual Disciplinary Committee Hearings for a period of three (3) years",
+      "planned_advert_date": "2026-04-24",
+      "planned_closing_date": "2026-05-18",
+      "planned_award_date": "2026-06-08",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-B82302D48E33145FC3752BA2",
+      "institution": "Free State - Education",
+      "description": "Data Projectors",
+      "planned_advert_date": "2026-04-30",
+      "planned_closing_date": "2026-05-15",
+      "planned_award_date": "2026-06-08",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-BC38E16CC06D4FA7D49979EE",
+      "institution": "South African National Parks",
+      "description": "Smart Water and Energy Meters Installed, and Monthly Subscription Services for Energy and Water Metering at Camp Level",
+      "planned_advert_date": "2026-05-01",
+      "planned_closing_date": "2026-06-01",
+      "planned_award_date": "2026-08-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "energy meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "energy meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-798FBC259F645D0E74E76FDF",
+      "institution": "Technology Innovation Agency",
+      "description": "Video conferencing equipment",
+      "planned_advert_date": "2026-05-01",
+      "planned_closing_date": "2026-05-25",
+      "planned_award_date": "2026-08-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
           ],
           "reason": "Specified equipment or process-integration scope"
         }
@@ -2568,7 +3728,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-13 13:40:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2586,6 +3746,221 @@
           ],
           "matched_keywords": [
             "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-AF3DCF18FC4E47081AC16FAE",
+      "institution": "Passenger Rail Agency of South Africa",
+      "description": "Supply, deliver, install and upgrade Energy Meters in the Western Cape Region",
+      "planned_advert_date": "2026-05-04",
+      "planned_closing_date": "2026-05-29",
+      "planned_award_date": "2026-06-18",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "energy meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "energy meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-AA0ED640CD949A2563593FD5",
+      "institution": "State Information Technology Agency",
+      "description": "ECCOGTA Video conferencing 26/27 OPP",
+      "planned_advert_date": "2026-05-04",
+      "planned_closing_date": "2026-05-18",
+      "planned_award_date": "2026-07-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-2479D44F2B6F81EC43E3D5F0",
+      "institution": "Medical Research Council of South Africa",
+      "description": "Video Conferencing Upgrade",
+      "planned_advert_date": "2026-05-05",
+      "planned_closing_date": "2026-06-01",
+      "planned_award_date": "2026-07-31",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-FF93761CF5EE16351D2C01F5",
+      "institution": "State Information Technology Agency",
+      "description": "Request for appointment of a Service Provider to Supply, Install and Maintain a Video Conferencing and Audio-Visual Solution at the Government Printing Works (GPW) for a Period of 36 Months.",
+      "planned_advert_date": "2026-05-29",
+      "planned_closing_date": "2026-06-23",
+      "planned_award_date": "2026-08-28",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-FF2DB6F1D17A656851C98DA1",
+      "institution": "Services Sector Education and Training Authority",
+      "description": "Media Projection Equipment and a Video Conferencing Application (HQ only)",
+      "planned_advert_date": "2026-05-31",
+      "planned_closing_date": "2026-06-30",
+      "planned_award_date": "2026-08-31",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
           ],
           "reason": "Specified equipment or process-integration scope"
         }
@@ -2611,7 +3986,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2629,6 +4004,178 @@
           ],
           "matched_keywords": [
             "interactive displays"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-82AA391E07A078432417F9BF",
+      "institution": "Mpumalanga - Provincial Treasury",
+      "description": "Boardroom Modernization (Wireless projectors, Digital whiteboards, sound integration & Sound proofing)",
+      "planned_advert_date": "2026-06-01",
+      "planned_closing_date": "2026-06-15",
+      "planned_award_date": "2026-07-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-150222EADCF7D17945BBE095",
+      "institution": "National Research Foundation",
+      "description": "NRF Digital signage solution",
+      "planned_advert_date": "2026-06-01",
+      "planned_closing_date": "2026-06-30",
+      "planned_award_date": "2026-09-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "digital signage"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "digital signage"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-6F238F7B5EDE34716E3EDFF9",
+      "institution": "George Municipality",
+      "description": "GMT055/25-26: TENDER FOR THE APPOINTMENT OF A SERVICE PROVIDER FOR THE READING OF WATER AND ELECTRICITY METERS AND PROVISION OF OTHER METER RELATED SERVICES ON BEHALF OF GEORGE MUNICIPALITY FROM DATE OF APPOINTMENT UNTIL 30 JUNE 2029.",
+      "planned_advert_date": "2026-06-04",
+      "planned_closing_date": "2026-07-06",
+      "planned_award_date": "2026-08-21",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "electricity meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "electricity meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-66C350D81C188DAAEF2A20B7",
+      "institution": "State Information Technology Agency",
+      "description": "Procurement of Video wall POCC  infrastructure",
+      "planned_advert_date": "2026-06-18",
+      "planned_closing_date": "2026-07-13",
+      "planned_award_date": "2026-08-17",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video wall"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video wall"
           ],
           "reason": "Specified equipment or process-integration scope"
         }
@@ -2654,7 +4201,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-13 13:40:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2672,6 +4219,350 @@
           ],
           "matched_keywords": [
             "huawei"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-C3C6C83F03E6E53F7A1856A2",
+      "institution": "Mpumalanga - Provincial Treasury",
+      "description": "Supply and installation of digital signage/screens in regional offices",
+      "planned_advert_date": "2026-06-30",
+      "planned_closing_date": "2026-07-30",
+      "planned_award_date": "2026-08-31",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "digital signage"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "digital signage"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-AE911DE1B4362AA4EB98C3B0",
+      "institution": "Justice & Constitutional Development",
+      "description": "Appointment of a service provider for installation of smart meters in all Department of Justice and Constitutional Development properties",
+      "planned_advert_date": "2026-07-01",
+      "planned_closing_date": "2026-08-01",
+      "planned_award_date": "2026-10-01",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-9AC41E3E52971BB69DCE9DFC",
+      "institution": "Kwa-Zulu Natal - Ithala Development Finance Corporation",
+      "description": "Water smart meters",
+      "planned_advert_date": "2026-07-15",
+      "planned_closing_date": "2026-07-07",
+      "planned_award_date": "2026-09-02",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-F585FCFF58DA8020896708E2",
+      "institution": "Kwa-Zulu Natal - Ithala Development Finance Corporation",
+      "description": "Electrical smart meters",
+      "planned_advert_date": "2026-07-15",
+      "planned_closing_date": "2026-07-07",
+      "planned_award_date": "2026-09-02",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-D60524A5A243073B1126AB4C",
+      "institution": "Gauteng - Co-operative Governance & Traditional Affairs (COGTA)",
+      "description": "2 Municipalities supported with the provision of a head end system for smart meters",
+      "planned_advert_date": "2026-07-17",
+      "planned_closing_date": "2026-08-14",
+      "planned_award_date": "2026-09-25",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "smart meters"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "smart meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-B166D392593E003A24272FFE",
+      "institution": "Eastern Cape - Health",
+      "description": "Supply and Delivery of IT Equipment (Projectors, Nurse Carts,  Networking and accessories) for the ECDoH for 36 months",
+      "planned_advert_date": "2026-07-31",
+      "planned_closing_date": "2026-08-31",
+      "planned_award_date": "2026-11-02",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-815C9E0CA608530901EF190B",
+      "institution": "National - Environment, Forestry and Fisheries",
+      "description": "APPOINTMENT OF SERVICE PROVIDER FOR VIDEO CONFERENCING",
+      "planned_advert_date": "2026-08-03",
+      "planned_closing_date": "2026-08-23",
+      "planned_award_date": "2026-11-24",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-4FF4621327A9AC38B8134ABD",
+      "institution": "Iziko Museums of Cape Town",
+      "description": "AV including Digital interactive boards and projectors for Exhibitions and Research",
+      "planned_advert_date": "2026-09-03",
+      "planned_closing_date": "2026-09-30",
+      "planned_award_date": "2026-11-02",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
           ],
           "reason": "Specified equipment or process-integration scope"
         }
@@ -2697,7 +4588,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2715,6 +4606,49 @@
           ],
           "matched_keywords": [
             "dosing system"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-A1A5620FF91BABE56433D0B6",
+      "institution": "North West - Department of Education and Sport Development",
+      "description": "PROCUREMENT AND DELIVERY OF DATA PROJECTORS TO 100 MST SCHOOLS",
+      "planned_advert_date": "2026-09-18",
+      "planned_closing_date": "2026-09-25",
+      "planned_award_date": "2026-10-23",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "OVERDUE",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
           ],
           "reason": "Specified equipment or process-integration scope"
         }
@@ -2740,7 +4674,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2786,7 +4720,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-19 06:10:55",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "MEXEL"
       ],
@@ -2831,7 +4765,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-10-20 06:03:04",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2874,7 +4808,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-10-20 06:03:04",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2917,7 +4851,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2960,7 +4894,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-10 06:27:51",
+      "last_seen_at": "2026-12-14 06:02:18",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -2978,6 +4912,135 @@
           ],
           "matched_keywords": [
             "dosing system"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-BA59967CE1A497565F5C83CB",
+      "institution": "The Presidency",
+      "description": "Appointment of a service provider to provide TE Mobile/Video Conferencing for a period of 12 months",
+      "planned_advert_date": "2026-11-16",
+      "planned_closing_date": "2026-11-30",
+      "planned_award_date": "2027-01-08",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "DUE_SOON",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-9CC6EB60D1F1FD94130C152E",
+      "institution": "South African Social Security Agency",
+      "description": "Video conferencing equipment, NW",
+      "planned_advert_date": "2026-12-01",
+      "planned_closing_date": "2027-01-15",
+      "planned_award_date": "2027-01-29",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "video conferencing"
+      ],
+      "lifecycle_stage": "DUE_SOON",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "video conferencing"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ],
+      "company": "Phakathi"
+    },
+    {
+      "external_id": "TPP-9FAC8F05605C3BA4580EA0C2",
+      "institution": "Passenger Rail Agency of South Africa",
+      "description": "Projectors",
+      "planned_advert_date": "2027-01-03",
+      "planned_closing_date": "2027-01-10",
+      "planned_award_date": "2027-01-20",
+      "category": "PHAKATHI",
+      "classification_reason": "Phakathi Match: 1 keyword(s)",
+      "matched_keywords": [
+        "projectors"
+      ],
+      "lifecycle_stage": "DUE_SOON",
+      "source": "National Treasury Procurement Plans",
+      "source_url": "https://www.etenders.gov.za/Home/ProcurementPlans",
+      "matched_tender_ref": null,
+      "is_active": 1,
+      "retired_at": null,
+      "first_seen_at": "2026-12-14 06:02:18",
+      "last_seen_at": "2026-12-14 06:02:18",
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "projectors"
           ],
           "reason": "Specified equipment or process-integration scope"
         }
