@@ -23,7 +23,7 @@ PyYAML==6.0.1
 python-dotenv==1.2.2
 
 # Utilities
-python-dateutil==2.8.2
+python-dateutil==4.0.0
 urllib3==2.8.0
 
 # Retry / backoff
