@@ -10,6 +10,10 @@ updates:
       timezone: "Africa/Johannesburg"
     open-pull-requests-limit: 5
     groups:
+      vitest-toolchain:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
       dashboard-minor-patch:
         patterns:
           - "*"
