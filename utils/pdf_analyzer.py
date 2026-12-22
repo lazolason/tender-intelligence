@@ -8,8 +8,6 @@ import requests
 from datetime import datetime
 from dateutil import parser as date_parser
 from typing import Dict, List, Optional, Tuple
-import os
-import tempfile
 
 from utils.retry_tools import secure_request_kwargs, validate_outbound_url, guarded_request
 
@@ -48,42 +46,27 @@ def download_pdf(url: str, timeout: int = 30) -> Optional[bytes]:
 
 def extract_text_from_pdf(pdf_content: bytes) -> str:
     """
-    Extract text from PDF content
-    
+    Extract text from PDF content using pypdf.
+
+    pdfplumber is intentionally not used: it pulls in Pillow, which is not
+    needed for text extraction and expands the runtime dependency surface.
+
     Args:
         pdf_content: PDF file content as bytes
-        
+
     Returns:
         Extracted text as string
     """
     try:
-        import pdfplumber
-        with tempfile.NamedTemporaryFile(delete=False, suffix='.pdf') as tmp:
-            tmp.write(pdf_content)
-            tmp.close()
-            
-            text = ""
-            with pdfplumber.open(tmp.name) as pdf:
-                for page in pdf.pages:
-                    page_text = page.extract_text()
-                    if page_text:
-                        text += page_text + "\n"
-            
-            os.unlink(tmp.name)
-            return text
-    except ImportError:
-        # Fallback to pypdf if pdfplumber is not available
-        try:
-            import pypdf
-            from io import BytesIO
-            pdf_reader = pypdf.PdfReader(BytesIO(pdf_content))
-            text = ""
-            for page in pdf_reader.pages:
-                text += page.extract_text() + "\n"
-            return text
-        except Exception as e:
-            print(f"   ⚠️ PDF text extraction failed: {e}")
-            return ""
+        import pypdf
+        from io import BytesIO
+        pdf_reader = pypdf.PdfReader(BytesIO(pdf_content))
+        text = ""
+        for page in pdf_reader.pages:
+            page_text = page.extract_text()
+            if page_text:
+                text += page_text + "\n"
+        return text
     except Exception as e:
         print(f"   ⚠️ PDF text extraction failed: {e}")
         return ""

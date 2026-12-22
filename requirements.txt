@@ -37,8 +37,7 @@ python-Levenshtein==0.25.1
 # PHASE 1: INTELLIGENCE ENHANCEMENTS
 # ==========================================================
 
-# PDF Processing
-pdfplumber>=0.9.0
+# PDF Processing (pypdf extracts text directly without Pillow)
 pypdf==6.21.4
 
 # Multi-channel Alerts

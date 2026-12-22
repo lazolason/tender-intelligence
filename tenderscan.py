@@ -134,7 +134,7 @@ except ImportError:
     PDF_ANALYZER_AVAILABLE = False
     log_error(
         LOG_FILE,
-        "PDF analyzer not available - install with: pip install pdfplumber pypdf",
+        "PDF analyzer not available - install with: pip install pypdf",
     )
 
 try:
