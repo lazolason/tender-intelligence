@@ -1,0 +1,53 @@
+name: Merge green Dependabot updates
+
+on:
+  workflow_run:
+    workflows: ["Test and Lint"]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    if: github.repository == 'lazolason/tender-intelligence' && github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Squash merge labelled patch and minor Dependabot PRs
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          prs=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}/pull_requests")
+          pr_number=$(jq -r '.[0].number // empty' <<<"$prs")
+          [ -n "$pr_number" ] || { echo "No pull request for this run; skipping."; exit 0; }
+          pr=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${pr_number}")
+          field() { jq -r "$1" <<<"$pr"; }
+          [ "$(field .user.login)" = "dependabot[bot]" ] || { echo "Not a Dependabot PR; skipping."; exit 0; }
+          [ "$(field .state)" = "open" ] || { echo "PR is not open; skipping."; exit 0; }
+          [ "$(field .draft)" = "false" ] || { echo "PR is a draft; skipping."; exit 0; }
+          [ "$(field .base.ref)" = "main" ] || { echo "PR does not target main; skipping."; exit 0; }
+          [ "$(field .head.repo.full_name)" = "$GITHUB_REPOSITORY" ] || { echo "PR head is not in this repository; skipping."; exit 0; }
+          case "$(field .head.ref)" in
+            dependabot/*) ;;
+            *) echo "Not a Dependabot branch; skipping."; exit 0 ;;
+          esac
+          [ "$(field .head.sha)" = "$TESTED_SHA" ] || { echo "PR head moved after the green run; skipping."; exit 0; }
+          if ! jq -e '.labels[]? | select(.name == "automerge-patch-minor")' <<<"$pr" >/dev/null; then
+            echo "PR lacks the patch/minor auto-merge label; holding."
+            exit 0
+          fi
+          label_actor=$(gh api --paginate "repos/${GITHUB_REPOSITORY}/issues/${pr_number}/events?per_page=100" \
+            --jq '[.[] | select(.event == "labeled" and .label.name == "automerge-patch-minor")] | last | .actor.login // empty')
+          [ "$label_actor" = "github-actions[bot]" ] || { echo "Auto-merge label was not applied by the metadata workflow; holding."; exit 0; }
+          checks=$(gh api "repos/${GITHUB_REPOSITORY}/commits/${TESTED_SHA}/check-runs?per_page=100")
+          for name in python-lint dashboard-test python-test python-ml-dependency-audit; do
+            conclusion=$(jq -r --arg n "$name" '[.check_runs[] | select(.name == $n)] | sort_by(.id) | last | .conclusion // empty' <<<"$checks")
+            [ "$conclusion" = "success" ] || { echo "Check ${name} is '${conclusion}' on ${TESTED_SHA}; holding."; exit 0; }
+          done
+          gh pr merge "$pr_number" --repo "$GITHUB_REPOSITORY" --squash --delete-branch --match-head-commit "$TESTED_SHA"
