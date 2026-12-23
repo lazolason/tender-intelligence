@@ -31,6 +31,8 @@ jobs:
           [ "$(field .user.login)" = "dependabot[bot]" ] || { echo "Not a Dependabot PR; skipping."; exit 0; }
           [ "$(field .state)" = "open" ] || { echo "PR is not open; skipping."; exit 0; }
           [ "$(field .draft)" = "false" ] || { echo "PR is a draft; skipping."; exit 0; }
+          [ "$(field .base.ref)" = "main" ] || { echo "PR does not target main; skipping."; exit 0; }
+          [ "$(field .head.repo.full_name)" = "$GITHUB_REPOSITORY" ] || { echo "PR head is not in this repository; skipping."; exit 0; }
           case "$(field .head.ref)" in
             dependabot/*) ;;
             *) echo "Not a Dependabot branch; skipping."; exit 0 ;;
@@ -40,4 +42,12 @@ jobs:
             echo "PR lacks the patch/minor auto-merge label; holding."
             exit 0
           fi
+          label_actor=$(gh api --paginate "repos/${GITHUB_REPOSITORY}/issues/${pr_number}/events?per_page=100" \
+            --jq '[.[] | select(.event == "labeled" and .label.name == "automerge-patch-minor")] | last | .actor.login // empty')
+          [ "$label_actor" = "github-actions[bot]" ] || { echo "Auto-merge label was not applied by the metadata workflow; holding."; exit 0; }
+          checks=$(gh api "repos/${GITHUB_REPOSITORY}/commits/${TESTED_SHA}/check-runs?per_page=100")
+          for name in python-lint dashboard-test python-test python-ml-dependency-audit; do
+            conclusion=$(jq -r --arg n "$name" '[.check_runs[] | select(.name == $n)] | sort_by(.id) | last | .conclusion // empty' <<<"$checks")
+            [ "$conclusion" = "success" ] || { echo "Check ${name} is '${conclusion}' on ${TESTED_SHA}; holding."; exit 0; }
+          done
           gh pr merge "$pr_number" --repo "$GITHUB_REPOSITORY" --squash --delete-branch --match-head-commit "$TESTED_SHA"
