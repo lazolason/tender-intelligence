@@ -41,5 +41,5 @@ python-Levenshtein==0.28.0
 pypdf==7.4.2
 
 # Multi-channel Alerts
-slack-sdk>=3.0.0
+slack-sdk>=3.53.0
 twilio>=8.0.0
