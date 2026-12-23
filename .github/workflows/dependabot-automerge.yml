@@ -1,0 +1,43 @@
+name: Merge green Dependabot updates
+
+on:
+  workflow_run:
+    workflows: ["Test and Lint"]
+    types: [completed]
+
+permissions:
+  actions: read
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    if: github.repository == 'lazolason/tender-intelligence' && github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Squash merge labelled patch and minor Dependabot PRs
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          TESTED_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          set -euo pipefail
+          prs=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}/pull_requests")
+          pr_number=$(jq -r '.[0].number // empty' <<<"$prs")
+          [ -n "$pr_number" ] || { echo "No pull request for this run; skipping."; exit 0; }
+          pr=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${pr_number}")
+          field() { jq -r "$1" <<<"$pr"; }
+          [ "$(field .user.login)" = "dependabot[bot]" ] || { echo "Not a Dependabot PR; skipping."; exit 0; }
+          [ "$(field .state)" = "open" ] || { echo "PR is not open; skipping."; exit 0; }
+          [ "$(field .draft)" = "false" ] || { echo "PR is a draft; skipping."; exit 0; }
+          case "$(field .head.ref)" in
+            dependabot/*) ;;
+            *) echo "Not a Dependabot branch; skipping."; exit 0 ;;
+          esac
+          [ "$(field .head.sha)" = "$TESTED_SHA" ] || { echo "PR head moved after the green run; skipping."; exit 0; }
+          if ! jq -e '.labels[]? | select(.name == "automerge-patch-minor")' <<<"$pr" >/dev/null; then
+            echo "PR lacks the patch/minor auto-merge label; holding."
+            exit 0
+          fi
+          gh pr merge "$pr_number" --repo "$GITHUB_REPOSITORY" --squash --delete-branch --match-head-commit "$TESTED_SHA"
