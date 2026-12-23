@@ -9,36 +9,36 @@ gunicorn==23.0.0
 
 # Scraping
 requests==2.34.2
-beautifulsoup4==4.12.2
+beautifulsoup4==4.15.0
 lxml>=4.9.3
 
 # Selenium (for National Treasury - optional on cloud)
-selenium==4.15.2
+selenium==4.55.0
 
 # Excel handling
-openpyxl==3.1.2
+openpyxl==3.1.5
 
 # Configuration
-PyYAML==6.0.1
-python-dotenv==1.2.2
+PyYAML==6.0.5
+python-dotenv==1.2.4
 
 # Utilities
 python-dateutil==2.8.2
-urllib3==2.8.0
+urllib3==2.8.1
 
 # Retry / backoff
 tenacity==8.2.3
 
 # Fuzzy duplicate detection
 fuzzywuzzy==0.18.0
-python-Levenshtein==0.25.1
+python-Levenshtein==0.28.0
 
 # ==========================================================
 # PHASE 1: INTELLIGENCE ENHANCEMENTS
 # ==========================================================
 
 # PDF Processing (pypdf extracts text directly without Pillow)
-pypdf==7.2.0
+pypdf==7.4.2
 
 # Multi-channel Alerts
 slack-sdk>=3.0.0
