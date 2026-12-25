@@ -1,12 +1,12 @@
 {
   "meta": {
-    "last_sync": "2026-12-24 08:01",
+    "last_sync": "2026-12-25 08:01",
     "snapshot_origin": "local_database",
     "next_run": "Daily 08:00",
     "tender_count": 26,
-    "last_update": "2026-12-24T08:01:43.174476",
+    "last_update": "2026-12-25T08:01:45.860881",
     "planned_opportunity_count": 47,
-    "data_as_of": "2026-12-24",
+    "data_as_of": "2026-12-25",
     "checked_at": "2026-11-04T16:57:32.880462+00:00",
     "review_queue": [
       {
@@ -2129,14 +2129,14 @@
       "ref": "E4005GXMPCAM",
       "title": "E4005GXMPCAM Supply and Delivery of Flowmeter Spares at Camden Power Station (once-off).",
       "description": "E4005GXMPCAM Supply and Delivery of Flowmeter Spares at Camden Power Station (once-off). | Reference: E4005GXMPCAM | Supplies: General | Request for Bid(Open-Tender) | n/a",
-      "client": "Eskom",
+      "client": "ESKOM",
       "priority": "HIGH",
       "score": 8.2,
       "category": "PHAKATHI",
-      "source": "Eskom",
-      "url": "https://tenderbulletin.eskom.co.za/tender/97279",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
       "company": "Phakathi",
-      "closing_date": "2027-01-27T10:00:00",
+      "closing_date": "2027-01-27",
       "matched_keywords": [
         "flowmeter"
       ],
@@ -2647,16 +2647,16 @@
     },
     {
       "ref": "E3783DXLIMOU",
-      "title": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data\nconcentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole\ntop split metering kiosks, secure pole mount DC kiosk and all associated accessories\nincluding the decommissioning, scrapping and disposal of existing meters for the Distribution\nDivision in the LimLanga cluster",
+      "title": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data concentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole top split metering kiosks, secure pole mount DC kiosk and all associated accessories including the decommissioning, scrapping and disposal of existing meters for the Distribution Division in the LimLanga cluster for a period of 2 years.",
       "description": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data concentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole top split metering kiosks, secure pole mount DC kiosk and all associated accessories including the decommissioning, scrapping and disposal of existing meters for the Distribution Division in the LimLanga cluster for a period of 2 years. | Reference: E3783DXLIMOU | Electricity, gas, steam and air conditioning | Request for Bid(Open-Tender) | N/A",
-      "client": "Eskom",
+      "client": "ESKOM",
       "priority": "HIGH",
       "score": 8.2,
       "category": "PHAKATHI",
-      "source": "Eskom",
-      "url": "https://tenderbulletin.eskom.co.za/tender/96833",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
       "company": "Phakathi",
-      "closing_date": "2027-01-12T10:00:00",
+      "closing_date": "2027-01-12",
       "matched_keywords": [
         "smart meters"
       ],
@@ -2758,14 +2758,14 @@
     },
     {
       "ref": "135G/2026/27",
-      "title": "The supply, delivery and offloading of\r\nelectromagnetic, battery operated and mechanical flow meters...",
+      "title": "THE SUPPLY, DELIVERY AND OFFLOADING OF ELECTROMAGNETIC, BATTERY OPERATED AND MECHANICAL FLOW METERS AND APPROACH AND TAIL PIPE SETS",
       "description": "THE SUPPLY, DELIVERY AND OFFLOADING OF ELECTROMAGNETIC, BATTERY OPERATED AND MECHANICAL FLOW METERS AND APPROACH AND TAIL PIPE SETS | Reference: 135G/2026/27 | Supplies: General | Request for Bid(Open-Tender) | N/A",
       "client": "City of Cape Town",
       "priority": "MEDIUM",
       "score": 6.2,
       "category": "PHAKATHI",
-      "source": "City of Cape Town",
-      "url": "https://www.google.com/search?q=135G/2026/27%20The%20supply%2C%20delivery%20and%20offloading%20of%0D%0A%20tender%20site%3Agov.za",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
       "company": "Phakathi",
       "closing_date": "2027-02-04",
       "matched_keywords": [
@@ -3119,7 +3119,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3162,7 +3162,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3205,7 +3205,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3248,7 +3248,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3291,7 +3291,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3334,7 +3334,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3377,7 +3377,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3421,7 +3421,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3464,7 +3464,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3507,7 +3507,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3550,7 +3550,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3593,7 +3593,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3636,7 +3636,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3679,7 +3679,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3722,7 +3722,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3765,7 +3765,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-13 13:40:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3808,7 +3808,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3851,7 +3851,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3894,7 +3894,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3937,7 +3937,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3980,7 +3980,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4023,7 +4023,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4066,7 +4066,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4109,7 +4109,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4152,7 +4152,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4195,7 +4195,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4238,7 +4238,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-13 13:40:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4281,7 +4281,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4324,7 +4324,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4367,7 +4367,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4410,7 +4410,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4453,7 +4453,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4496,7 +4496,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4539,7 +4539,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4582,7 +4582,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4625,7 +4625,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4668,7 +4668,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4711,7 +4711,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4757,7 +4757,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-19 06:10:55",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "MEXEL"
       ],
@@ -4802,7 +4802,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-10-20 06:03:04",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4845,7 +4845,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-10-20 06:03:04",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4888,7 +4888,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4931,7 +4931,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4974,7 +4974,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -5017,7 +5017,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -5060,7 +5060,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-18 06:01:46",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -5103,7 +5103,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-24 06:01:43",
+      "last_seen_at": "2026-12-25 06:01:45",
       "portfolios": [
         "PHAKATHI"
       ],
