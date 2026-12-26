@@ -1,12 +1,12 @@
 {
   "meta": {
-    "last_sync": "2026-12-25 08:01",
+    "last_sync": "2026-12-26 08:01",
     "snapshot_origin": "local_database",
     "next_run": "Daily 08:00",
     "tender_count": 26,
-    "last_update": "2026-12-25T08:01:45.860881",
+    "last_update": "2026-12-26T08:01:45.058003",
     "planned_opportunity_count": 47,
-    "data_as_of": "2026-12-25",
+    "data_as_of": "2026-12-26",
     "checked_at": "2026-11-04T16:57:32.880462+00:00",
     "review_queue": [
       {
@@ -3119,7 +3119,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3162,7 +3162,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3205,7 +3205,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3248,7 +3248,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3291,7 +3291,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3334,7 +3334,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3377,7 +3377,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3421,7 +3421,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3464,7 +3464,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3507,7 +3507,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3550,7 +3550,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3593,7 +3593,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3636,7 +3636,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3679,7 +3679,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3722,7 +3722,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3765,7 +3765,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-13 13:40:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3808,7 +3808,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3851,7 +3851,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3894,7 +3894,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3937,7 +3937,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -3980,7 +3980,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4023,7 +4023,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4066,7 +4066,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4109,7 +4109,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4152,7 +4152,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4195,7 +4195,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4238,7 +4238,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-13 13:40:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4281,7 +4281,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4324,7 +4324,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4367,7 +4367,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4410,7 +4410,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4453,7 +4453,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4496,7 +4496,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4539,7 +4539,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4582,7 +4582,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4625,7 +4625,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4668,7 +4668,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4711,7 +4711,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4757,7 +4757,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-08-19 06:10:55",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "MEXEL"
       ],
@@ -4802,7 +4802,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-10-20 06:03:04",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4845,7 +4845,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-10-20 06:03:04",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4888,7 +4888,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4931,7 +4931,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-11-05 06:03:23",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -4974,7 +4974,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -5017,7 +5017,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -5060,7 +5060,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-18 06:01:46",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
@@ -5103,7 +5103,7 @@
       "is_active": 1,
       "retired_at": null,
       "first_seen_at": "2026-12-14 06:02:18",
-      "last_seen_at": "2026-12-25 06:01:45",
+      "last_seen_at": "2026-12-26 06:01:44",
       "portfolios": [
         "PHAKATHI"
       ],
