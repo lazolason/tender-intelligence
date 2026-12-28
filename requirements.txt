@@ -10,7 +10,7 @@ gunicorn==23.0.0
 # Scraping
 requests==2.34.2
 beautifulsoup4==4.15.0
-lxml>=4.9.3
+lxml>=6.2.1
 
 # Selenium (for National Treasury - optional on cloud)
 selenium==4.55.0
