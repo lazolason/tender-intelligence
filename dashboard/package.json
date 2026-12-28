@@ -28,7 +28,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "hammerjs": "^2.0.10"
   },
   "overrides": {
