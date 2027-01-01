@@ -1,12 +1,12 @@
 {
   "meta": {
-    "last_sync": "2026-12-31 08:01",
+    "last_sync": "2027-01-01 11:11",
     "snapshot_origin": "local_database",
     "next_run": "Daily 08:00",
-    "tender_count": 27,
-    "last_update": "2026-12-31T08:01:42.187566",
+    "tender_count": 28,
+    "last_update": "2027-01-01T11:11:17.857522",
     "planned_opportunity_count": 47,
-    "data_as_of": "2026-12-31",
+    "data_as_of": "2027-01-01",
     "checked_at": "2026-11-04T16:57:32.880462+00:00",
     "review_queue": [
       {
@@ -2126,6 +2126,43 @@
   },
   "tenders": [
     {
+      "ref": "CE3159GXMPLET",
+      "title": "Cancelation: Supply and installation of fuel oil flow meters and system components.",
+      "description": "\u2022 Supply and install fuel oil flow meters and extra system components\n\u2022 The fuel oil flow meters must comply to required specifications:\n\u2022 Must be able to measure bunker 150 fuel oil. \n\u2022 The service provider must remove the old turbine flow meters and replace it with a spool piece. It will be supplied and installed by the service provider.",
+      "client": "Eskom",
+      "priority": "HIGH",
+      "score": 8.2,
+      "category": "PHAKATHI",
+      "source": "Eskom",
+      "url": "https://tenderbulletin.eskom.co.za/tender/97376",
+      "company": "Phakathi",
+      "closing_date": "2027-12-31T10:00:00",
+      "matched_keywords": [
+        "flow meters"
+      ],
+      "portfolios": [
+        "PHAKATHI"
+      ],
+      "companies": [
+        "Phakathi"
+      ],
+      "capabilities": [
+        "Equipment, instrumentation and integration"
+      ],
+      "portfolio_matches": [
+        {
+          "portfolio": "PHAKATHI",
+          "capabilities": [
+            "Equipment, instrumentation and integration"
+          ],
+          "matched_keywords": [
+            "flow meters"
+          ],
+          "reason": "Specified equipment or process-integration scope"
+        }
+      ]
+    },
+    {
       "ref": "E2941GXMPARNA",
       "title": "Notification of tender award for the provision of Reserve Feed Water Tank (RFWT) balance main flow meter installation project at Arnot power station for a period of 3 years",
       "description": "Notification of tender award for the provision of Reserve Feed Water Tank (RFWT) balance main flow meter installation project at Arnot power station for a period of 3 years",
@@ -2166,14 +2203,14 @@
       "ref": "E4005GXMPCAM",
       "title": "E4005GXMPCAM Supply and Delivery of Flowmeter Spares at Camden Power Station (once-off).",
       "description": "E4005GXMPCAM Supply and Delivery of Flowmeter Spares at Camden Power Station (once-off). | Reference: E4005GXMPCAM | Supplies: General | Request for Bid(Open-Tender) | n/a",
-      "client": "Eskom",
+      "client": "ESKOM",
       "priority": "HIGH",
       "score": 8.2,
       "category": "PHAKATHI",
-      "source": "Eskom",
-      "url": "https://tenderbulletin.eskom.co.za/tender/97279",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
       "company": "Phakathi",
-      "closing_date": "2027-01-27T10:00:00",
+      "closing_date": "2027-01-27",
       "matched_keywords": [
         "flowmeter"
       ],
@@ -2684,16 +2721,16 @@
     },
     {
       "ref": "E3783DXLIMOU",
-      "title": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data\nconcentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole\ntop split metering kiosks, secure pole mount DC kiosk and all associated accessories\nincluding the decommissioning, scrapping and disposal of existing meters for the Distribution\nDivision in the LimLanga cluster",
+      "title": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data concentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole top split metering kiosks, secure pole mount DC kiosk and all associated accessories including the decommissioning, scrapping and disposal of existing meters for the Distribution Division in the LimLanga cluster for a period of 2 years.",
       "description": "The appointment of 100 qualifying panel contractors for the installation of smart meters, data concentrators, ready board retrofit, access covers, insulation piercing connector (IPC), pole top split metering kiosks, secure pole mount DC kiosk and all associated accessories including the decommissioning, scrapping and disposal of existing meters for the Distribution Division in the LimLanga cluster for a period of 2 years. | Reference: E3783DXLIMOU | Electricity, gas, steam and air conditioning | Request for Bid(Open-Tender) | N/A",
-      "client": "Eskom",
+      "client": "ESKOM",
       "priority": "HIGH",
       "score": 8.2,
       "category": "PHAKATHI",
-      "source": "Eskom",
-      "url": "https://tenderbulletin.eskom.co.za/tender/96833",
+      "source": "National Treasury",
+      "url": "https://www.etenders.gov.za/Home/opportunities",
       "company": "Phakathi",
-      "closing_date": "2027-01-12T10:00:00",
+      "closing_date": "2027-01-12",
       "matched_keywords": [
         "smart meters"
       ],
