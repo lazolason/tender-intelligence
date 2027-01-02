@@ -1,12 +1,12 @@
 {
   "meta": {
-    "last_sync": "2027-01-01 11:11",
+    "last_sync": "2027-01-02 08:01",
     "snapshot_origin": "local_database",
     "next_run": "Daily 08:00",
     "tender_count": 28,
-    "last_update": "2027-01-01T11:11:17.857522",
+    "last_update": "2027-01-02T08:01:17.043533",
     "planned_opportunity_count": 47,
-    "data_as_of": "2027-01-01",
+    "data_as_of": "2027-01-02",
     "checked_at": "2026-11-04T16:57:32.880462+00:00",
     "review_queue": [
       {
